@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Başlık ve Kapak Analizi</title>
+<style>
+:root{color-scheme:light dark;--zemin:light-dark(#f6f7f5,#14181a);--kart:light-dark(#fff,#1d2325);--yazi:light-dark(#1a2224,#e8edec);--soluk:light-dark(#5b686b,#9aa8aa);--cizgi:light-dark(#dde2e0,#30393c);--tutan:light-dark(#0b7a66,#3fc4a8);--normal:light-dark(#a9b4b3,#5d6b6e)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--zemin);color:var(--yazi);font:16px/1.5 system-ui,sans-serif}
+main{max-width:860px;margin:auto;padding:20px 16px 48px}
+h1{font-size:1.5rem;margin:0}h2{font-size:1.2rem;margin:32px 0 4px}h3{font-size:1rem;margin:0 0 10px}
+p{margin:4px 0}.soluk{color:var(--soluk);font-size:.875rem}
+#secim{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:18px 0}
+label{font-size:.875rem;color:var(--soluk)}
+select{display:block;width:100%;min-height:44px;margin-top:4px;padding:0 10px;font:inherit;color:var(--yazi);background:var(--kart);border:1px solid var(--cizgi);border-radius:8px}
+.izgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin-top:12px}
+.kart{background:var(--kart);border:1px solid var(--cizgi);border-radius:10px;padding:14px;min-width:0}
+.satir{margin-top:10px}.ust{display:flex;justify-content:space-between;gap:12px;font-size:.9rem}
+.ust span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+.cubuk{height:6px;border-radius:3px;margin-top:3px;min-width:2px}
+.tutan{background:var(--tutan)}.normal{background:var(--normal)}
+.isaret{display:inline-block;width:12px;height:8px;border-radius:2px;margin:0 4px 0 0}
+a.kart{display:block;color:inherit;text-decoration:none}a.kart:focus-visible,select:focus-visible{outline:2px solid var(--tutan);outline-offset:2px}
+img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:var(--cizgi)}
+.baslik{font-weight:600;margin-top:10px;overflow-wrap:anywhere}.kat{color:var(--tutan);font-weight:700}
+</style>
+</head>
+<body><main>
+<h1>Başlık ve Kapak Analizi</h1>
+<p class="soluk" id="durum">Yükleniyor…</p>
+<div id="secim"></div>
+<div id="icerik"></div>
+</main>
+<script>
+const ETIKET={kategori:"Kategori",bolge:"Bölge",tur:"Video türü",boy:"Kanal boyu"};
+const $=id=>document.getElementById(id);
+const sayi=n=>n==null?"gizli":new Intl.NumberFormat("tr",{notation:"compact",maximumFractionDigits:1}).format(n);
+function el(ad,sinif,...ic){const e=document.createElement(ad);if(sinif)e.className=sinif;e.append(...ic);return e}
+
+function satir(k){
+  const cubuk=tur=>{const c=el("div","cubuk "+tur);c.style.width=k[tur]+"%";return c};
+  return el("div","satir",el("div","ust",el("span","",k.deger),el("span","",`%${k.tutan} / %${k.normal}`)),cubuk("tutan"),cubuk("normal"));
+}
+function kaliplar(ad,veri){
+  const adlar=Object.keys(veri);
+  const govde=adlar.length?el("div","izgara",...adlar.map(a=>el("section","kart",el("h3","",a),...veri[a].map(satir))))
+    :el("p","soluk","Kıyas için henüz yeterli video yok. Veri her gün artıyor.");
+  return [el("h2","",ad),govde];
+}
+function ornek(v){
+  const resim=el("img");resim.src=`https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`;resim.alt="";resim.loading="lazy";
+  const e=v.etiket,a=el("a","kart",resim,el("p","baslik",v.baslik),
+    el("p","",el("span","kat",`${v.kat.toLocaleString("tr")} kat`),` · ${sayi(v.izlenme)} izlenme`),
+    el("p","soluk",`${v.kanal} · ${sayi(v.abone)} abone · ${sayi(v.begeni)} beğeni · ${sayi(v.yorum)} yorum`));
+  if(e)a.append(el("p","soluk",[e["Başlık kalıbı"],e["Kapak teması"],e["Kapak düzeni"],...e.Vurgu].join(" · ")),el("p","soluk","Sordurduğu: "+e.soru));
+  a.href="https://www.youtube.com/watch?v="+v.id;a.target="_blank";a.rel="noopener";
+  return a;
+}
+function goster(r){
+  const g=r.gruplar[Object.keys(ETIKET).map(k=>$(k).value).join("|")];
+  $("icerik").replaceChildren(
+    el("p","",`${g.kanal} kanal, ${g.video} video. ${g.tutan} tanesi tuttu, ${g.etiketli} kapak incelendi.`),
+    el("p","soluk",el("i","isaret tutan"),"tutan videolar  ",el("i","isaret normal"),"normal videolar"),
+    ...kaliplar("Başlıklar",g.baslik),...kaliplar("Başlık kalıbı ve kapak",g.kapak),
+    el("h2","","Tutan örnekler"),
+    g.ornekler.length?el("div","izgara",...g.ornekler.map(ornek)):el("p","soluk","Bu seçimde tutan video bulunamadı."));
+}
+fetch("rapor.json",{cache:"no-cache"}).then(y=>{if(!y.ok)throw 0;return y.json()}).then(r=>{
+  $("durum").textContent=`Tutan: kanalının ortancasının en az ${r.tutan_kat} katı izlenen video. Güncelleme: ${new Date(r.tarih).toLocaleString("tr",{dateStyle:"medium",timeStyle:"short"})}`;
+  for(const [k,degerler] of Object.entries(r.secim)){
+    const s=el("select","",...degerler.map(d=>new Option(d)));s.id=k;s.onchange=()=>goster(r);
+    $("secim").append(el("label","",ETIKET[k],s));
+  }
+  goster(r);
+}).catch(()=>{$("durum").textContent="Rapor yüklenemedi. İlk günlük çalışma tamamlanınca burada görünecek."});
+</script></body></html>

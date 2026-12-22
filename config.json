@@ -1,0 +1,53 @@
+{
+  "ayarlar": {
+    "arama_gun": 30,
+    "video_yas_gun": [7, 90],
+    "grup_kanal_siniri": 60,
+    "kanal_konu_orani": 0.4,
+    "min_kanal_videosu": 5,
+    "min_izlenme": 1000,
+    "tutan_kat": 3,
+    "normal_kat": 1.5,
+    "kanal_boylari": {"küçük": [0, 50000], "orta": [50000, 500000], "büyük": [500000, null]},
+    "gemini_model": "gemini-3.5-flash-lite",
+    "gemini_gunluk_istek": 40,
+    "gemini_kapak_sayisi": 6,
+    "gemini_bekleme_sn": 5
+  },
+  "bolgeler": {
+    "Türkiye": {"regionCode": "TR", "relevanceLanguage": "tr"},
+    "Dünya": {"regionCode": "US", "relevanceLanguage": "en"}
+  },
+  "kategoriler": {
+    "Tarih": {
+      "Türkiye": {
+        "sorgular": ["tarih", "osmanlı tarihi", "tarihin gizemleri"],
+        "anahtarlar": ["tarih", "osmanlı", "savaş", "imparator", "padişah", "sultan", "antik", "roma", "yüzyıl", "atatürk", "medeniyet"]
+      },
+      "Dünya": {
+        "sorgular": ["history documentary", "ancient history", "history explained"],
+        "anahtarlar": ["histor", "ancient", "war", "empire", "medieval", "roman", "century", "king", "civilization"]
+      }
+    },
+    "Teknoloji": {
+      "Türkiye": {
+        "sorgular": ["teknoloji", "yapay zeka", "siber güvenlik"],
+        "anahtarlar": ["teknoloji", "yapay zeka", "siber", "hacker", "telefon", "bilgisayar", "yazılım", "robot", "chatgpt", "iphone", "android", "işlemci"]
+      },
+      "Dünya": {
+        "sorgular": ["technology explained", "ai tools", "cybersecurity"],
+        "anahtarlar": ["tech", "ai", "cyber", "hack", "phone", "computer", "software", "robot", "chatgpt", "android", "cpu", "gpu"]
+      }
+    },
+    "Hayvanlar": {
+      "Türkiye": {
+        "sorgular": ["hayvanlar", "kedi köpek", "vahşi hayvanlar"],
+        "anahtarlar": ["hayvan", "kedi", "köpek", "kuş", "yavru", "aslan", "vahşi", "doğa", "balık", "yılan"]
+      },
+      "Dünya": {
+        "sorgular": ["animals", "wildlife", "cute cats and dogs"],
+        "anahtarlar": ["animal", "wildlife", "cat", "dog", "pupp", "kitten", "bird", "lion", "nature", "pet", "snake"]
+      }
+    }
+  }
+}

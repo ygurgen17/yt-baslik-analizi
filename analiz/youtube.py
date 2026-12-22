@@ -1,0 +1,125 @@
+"""Kanalları bulur, videolarını çeker ve kanal ortancasına göre puanlar."""
+import re
+from datetime import datetime, timedelta, timezone
+from statistics import median
+
+from .ortak import AYAR, CONFIG
+
+API = "https://www.googleapis.com/youtube/v3/"
+SHORTS_SN = 180
+
+
+def parcala(liste, boy=50):
+    return [liste[i:i + boy] for i in range(0, len(liste), boy)]
+
+
+def sure_sn(iso):
+    g, s, d, sn = (int(x or 0) for x in re.fullmatch(
+        r"P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?)?", iso).groups())
+    return ((g * 24 + s) * 60 + d) * 60 + sn
+
+
+def konuya_uyar(snippet, anahtarlar, bolge):
+    metin = " ".join([snippet["title"], *snippet.get("tags", [])])
+    if bolge == "Türkiye":
+        metin = metin.replace("I", "ı").replace("İ", "i")
+    return bool(re.search(r"\b(?:%s)" % "|".join(map(re.escape, anahtarlar)), metin.lower()))
+
+
+class YouTube:
+    def __init__(self, oturum):
+        self.oturum = oturum
+
+    def liste(self, kaynak, **param):
+        yanit = self.oturum.get(API + kaynak, params={"maxResults": 50, **param}, timeout=30)
+        if yanit.status_code == 404:
+            return []
+        if not yanit.ok:
+            raise RuntimeError(f"YouTube {kaynak} {yanit.status_code}: {yanit.text[:300]}")
+        return yanit.json().get("items", [])
+
+    def kanal_kesfet(self, kanallar):
+        """Her kategori ve bölgede çok izlenen videolardan yeni kanallar ekler."""
+        baslangic = (datetime.now(timezone.utc) - timedelta(days=AYAR["arama_gun"])).strftime("%Y-%m-%dT%H:%M:%SZ")
+        for kategori, bolgeler in CONFIG["kategoriler"].items():
+            for bolge, tanim in bolgeler.items():
+                grup = {"kategori": kategori, "bolge": bolge}
+                bos = AYAR["grup_kanal_siniri"] - sum(grup.items() <= k.items() for k in kanallar.values())
+                for sorgu in tanim["sorgular"]:
+                    for sure in ("short", "medium"):
+                        if bos <= 0:
+                            break
+                        for v in self.liste("search", part="snippet", type="video", order="viewCount", q=sorgu,
+                                            videoDuration=sure, publishedAfter=baslangic, **CONFIG["bolgeler"][bolge]):
+                            kimlik = v["snippet"]["channelId"]
+                            if bos > 0 and kimlik not in kanallar:
+                                kanallar[kimlik] = dict(grup)
+                                bos -= 1
+
+    def kanal_bilgisi(self, kanallar):
+        """Ad, abone ve yükleme listesini tazeler; kapanan kanalları çıkarır."""
+        bulunan = {}
+        for grup in parcala([k for k, b in kanallar.items() if not b.get("elendi")]):
+            for k in self.liste("channels", part="snippet,statistics,contentDetails", id=",".join(grup)):
+                abone = k["statistics"].get("subscriberCount")
+                bulunan[k["id"]] = {
+                    "ad": k["snippet"]["title"],
+                    "abone": int(abone) if abone and not k["statistics"].get("hiddenSubscriberCount") else None,
+                    "liste": k["contentDetails"]["relatedPlaylists"]["uploads"]}
+        return bulunan
+
+    def videolar(self, kanallar):
+        """Konuya uyan kanalların puanlanmış videolarını döndürür."""
+        sonuc = []
+        for kimlik, bilgi in self.kanal_bilgisi(kanallar).items():
+            grup = kanallar[kimlik]
+            idler = [o["contentDetails"]["videoId"] for o in
+                     self.liste("playlistItems", part="contentDetails", playlistId=bilgi["liste"])]
+            ham = self.liste("videos", part="snippet,statistics,contentDetails,player", maxHeight=720,
+                             id=",".join(idler)) if idler else []
+            anahtarlar = CONFIG["kategoriler"][grup["kategori"]][grup["bolge"]]["anahtarlar"]
+            uyan = sum(konuya_uyar(v["snippet"], anahtarlar, grup["bolge"]) for v in ham)
+            if not ham or uyan / len(ham) < AYAR["kanal_konu_orani"]:
+                grup["elendi"] = True
+                continue
+            sonuc += puanla([dict(cozumle(v), **{k: grup[k] for k in ("kategori", "bolge")},
+                                  kanal=bilgi["ad"], kanal_id=kimlik, abone=bilgi["abone"])
+                             for v in ham if gecerli(v)])
+        return sonuc
+
+
+def yas_gun(v):
+    tarih = datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00"))
+    return (datetime.now(timezone.utc) - tarih).days
+
+
+def gecerli(v):
+    enaz, encok = AYAR["video_yas_gun"]
+    return (v["snippet"].get("liveBroadcastContent") == "none" and "viewCount" in v["statistics"]
+            and sure_sn(v["contentDetails"].get("duration", "P0D")) > 0 and enaz <= yas_gun(v) <= encok)
+
+
+def cozumle(v):
+    ist, oynatici = v["statistics"], v.get("player", {})
+    dikey = int(oynatici.get("embedWidth", 1)) <= int(oynatici.get("embedHeight", 0))
+    kisa = sure_sn(v["contentDetails"]["duration"]) <= SHORTS_SN
+    return {"id": v["id"], "baslik": v["snippet"]["title"], "tur": "Shorts" if dikey and kisa else "Uzun",
+            "izlenme": int(ist["viewCount"]),
+            **{ad: int(ist[alan]) if alan in ist else None
+               for ad, alan in (("begeni", "likeCount"), ("yorum", "commentCount"))}}
+
+
+def puanla(videolar):
+    """kat = izlenme / kanalın aynı türdeki diğer videolarının ortancası."""
+    sonuc = []
+    for tur in ("Shorts", "Uzun"):
+        ayni = [v for v in videolar if v["tur"] == tur]
+        if len(ayni) < AYAR["min_kanal_videosu"]:
+            continue
+        for v in ayni:
+            ortanca = median(d["izlenme"] for d in ayni if d is not v)
+            v["kat"] = round(v["izlenme"] / max(ortanca, 1), 1)
+            v["durum"] = ("tutan" if v["kat"] >= AYAR["tutan_kat"] and v["izlenme"] >= AYAR["min_izlenme"]
+                          else "normal" if v["kat"] < AYAR["normal_kat"] else "ara")
+        sonuc += ayni
+    return sonuc
