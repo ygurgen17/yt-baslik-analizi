@@ -3,7 +3,7 @@
 Her gün tarih, teknoloji ve hayvan kanallarını tarar; kendi kanalının ortancasını en az 3'e katlayan videoların başlık ve kapaklarını normal videolarla kıyaslar.
 
 ## Kurulum
-1. Settings → Secrets and variables → Actions: `YOUTUBE_API_KEY` ve `GEMINI_API_KEY` ekle.
+1. Settings → Secrets and variables → Actions: `YOUTUBE_API_KEY1` ve `GEMINI_API_KEY` ekle.
 2. Settings → Pages → Source: **GitHub Actions** seç.
 3. Actions → **Günlük analiz** → **Run workflow**.
 
