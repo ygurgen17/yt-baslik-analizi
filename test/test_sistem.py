@@ -109,6 +109,7 @@ class Test(unittest.TestCase):
     def test_konu(self):
         self.assertTrue(konuya_uyar({"title": "TARİHİN SIRLARI"}, ["tarih"], "Türkiye"))
         self.assertFalse(konuya_uyar({"title": "Education tips"}, ["cat"], "Dünya"))
+        self.assertFalse(konuya_uyar({"title": "Ancient history", "defaultAudioLanguage": "hi"}, ["ancient"], "Dünya"))
         self.assertFalse(konuya_uyar({"title": "Air travel"}, ["ai\\b"], "Dünya"))
 
     def test_az_videolu_kanal_puanlanmaz(self):

@@ -25,6 +25,9 @@ def sure_sn(iso):
 
 
 def konuya_uyar(snippet, anahtarlar, bolge):
+    dil = CONFIG["bolgeler"][bolge]["relevanceLanguage"]
+    if not snippet.get("defaultAudioLanguage", dil).startswith(dil):
+        return False
     metin = " ".join([snippet["title"], *snippet.get("tags", [])])
     if bolge == "Türkiye":
         metin = metin.replace("I", "ı").replace("İ", "i")
