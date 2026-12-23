@@ -11,7 +11,7 @@ from analiz import ortak
 from analiz.__main__ import calistir
 from analiz.kapak import SECENEKLER
 from analiz.rapor import baslik_ozellikleri
-from analiz.youtube import konuya_uyar, puanla, sure_sn
+from analiz.youtube import YouTube, konuya_uyar, puanla, sure_sn
 
 
 class Yanit:
@@ -85,6 +85,12 @@ class Test(unittest.TestCase):
             soru = next(x for x in grup["baslik"]["Başlık öğesi"] if x["deger"] == "soru işareti")
             self.assertEqual((soru["tutan"], soru["normal"]), (100, 0))
             self.assertEqual(len(self.calistir(SahteGemini())[1]), 18 + 240)
+
+    def test_elenen_kanal_yer_kaplamaz(self):
+        grup = {"kategori": "Tarih", "bolge": "Türkiye"}
+        kanallar = {f"X{i}": {**grup, "elendi": True} for i in range(ortak.AYAR["grup_kanal_siniri"])}
+        YouTube(SahteYouTube()).kanal_kesfet(kanallar)
+        self.assertIn("K1-tarih", kanallar)
 
     def test_sure(self):
         self.assertEqual([sure_sn(s) for s in ("PT45S", "PT1H2M", "P1DT1S", "P0D")], [45, 3720, 86401, 0])

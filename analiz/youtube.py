@@ -44,7 +44,8 @@ class YouTube:
         for kategori, bolgeler in CONFIG["kategoriler"].items():
             for bolge, tanim in bolgeler.items():
                 grup = {"kategori": kategori, "bolge": bolge}
-                bos = AYAR["grup_kanal_siniri"] - sum(grup.items() <= k.items() for k in kanallar.values())
+                bos = AYAR["grup_kanal_siniri"] - sum(
+                    grup.items() <= k.items() and not k.get("elendi") for k in kanallar.values())
                 for sorgu in tanim["sorgular"]:
                     for sure in ("short", "medium"):
                         if bos <= 0:
