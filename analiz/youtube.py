@@ -1,12 +1,17 @@
 """Kanalları bulur, videolarını çeker ve kanal ortancasına göre puanlar."""
 import re
 from datetime import datetime, timedelta, timezone
+from itertools import product
 from statistics import median
 
 from .ortak import AYAR, CONFIG
 
 API = "https://www.googleapis.com/youtube/v3/"
 SHORTS_SN = 180
+
+
+class KotaDoldu(RuntimeError):
+    """Günlük API sınırı bitti."""
 
 
 def parcala(liste, boy=50):
@@ -23,7 +28,7 @@ def konuya_uyar(snippet, anahtarlar, bolge):
     metin = " ".join([snippet["title"], *snippet.get("tags", [])])
     if bolge == "Türkiye":
         metin = metin.replace("I", "ı").replace("İ", "i")
-    return bool(re.search(r"\b(?:%s)" % "|".join(map(re.escape, anahtarlar)), metin.lower()))
+    return bool(re.search(r"\b(?:%s)" % "|".join(anahtarlar), metin.lower()))
 
 
 class YouTube:
@@ -34,50 +39,60 @@ class YouTube:
         yanit = self.oturum.get(API + kaynak, params={"maxResults": 50, **param}, timeout=30)
         if yanit.status_code == 404:
             return []
+        if yanit.status_code == 429 or (yanit.status_code == 403 and "quota" in yanit.text.lower()):
+            raise KotaDoldu(f"YouTube {kaynak} günlük sınırı doldu")
         if not yanit.ok:
             raise RuntimeError(f"YouTube {kaynak} {yanit.status_code}: {yanit.text[:300]}")
         return yanit.json().get("items", [])
 
     def kanal_kesfet(self, kanallar):
-        """Her kategori ve bölgede çok izlenen videolardan yeni kanallar ekler."""
-        baslangic = (datetime.now(timezone.utc) - timedelta(days=AYAR["arama_gun"])).strftime("%Y-%m-%dT%H:%M:%SZ")
-        for kategori, bolgeler in CONFIG["kategoriler"].items():
-            for bolge, tanim in bolgeler.items():
-                grup = {"kategori": kategori, "bolge": bolge}
-                bos = AYAR["grup_kanal_siniri"] - sum(
-                    grup.items() <= k.items() and not k.get("elendi") for k in kanallar.values())
-                for sorgu in tanim["sorgular"]:
-                    for sure in ("short", "medium"):
-                        if bos <= 0:
-                            break
-                        for v in self.liste("search", part="snippet", type="video", order="viewCount", q=sorgu,
-                                            videoDuration=sure, publishedAfter=baslangic, **CONFIG["bolgeler"][bolge]):
-                            kimlik = v["snippet"]["channelId"]
-                            if bos > 0 and kimlik not in kanallar:
-                                kanallar[kimlik] = dict(grup)
-                                bos -= 1
+        """Her kategori ve bölgede çok izlenen videolardan yeni kanallar ekler, en eksik gruptan başlar."""
+        def etkin(grup):
+            return sum(grup.items() <= k.items() and not k.get("elendi") for k in kanallar.values())
 
-    def kanal_bilgisi(self, kanallar):
-        """Ad, abone ve yükleme listesini tazeler; kapanan kanalları çıkarır."""
+        baslangic = (datetime.now(timezone.utc) - timedelta(days=AYAR["arama_gun"])).strftime("%Y-%m-%dT%H:%M:%SZ")
+        gruplar = [{"kategori": k, "bolge": b} for k, bolgeler in CONFIG["kategoriler"].items() for b in bolgeler]
+        for grup in sorted(gruplar, key=etkin):
+            for sorgu, sure in product(CONFIG["kategoriler"][grup["kategori"]][grup["bolge"]]["sorgular"],
+                                       ("short", "medium")):
+                bos = AYAR["grup_kanal_siniri"] - etkin(grup)
+                if bos <= 0:
+                    break
+                try:
+                    bulunan = self.liste("search", part="snippet", type="video", order="viewCount", q=sorgu,
+                                         videoDuration=sure, publishedAfter=baslangic, **CONFIG["bolgeler"][grup["bolge"]])
+                except KotaDoldu as hata:
+                    print(f"{hata}, yeni kanal araması yarına kaldı")
+                    return
+                yeni = dict.fromkeys(v["snippet"]["channelId"] for v in bulunan)
+                kanallar.update({k: dict(grup) for k in [k for k in yeni if k not in kanallar][:bos]})
+
+    def kanal_bilgisi(self, **secim):
+        """Ad, abone ve yükleme listesi. Kapanan kanallar sonuçta yer almaz."""
         bulunan = {}
-        for grup in parcala([k for k, b in kanallar.items() if not b.get("elendi")]):
-            for k in self.liste("channels", part="snippet,statistics,contentDetails", id=",".join(grup)):
-                abone = k["statistics"].get("subscriberCount")
-                bulunan[k["id"]] = {
-                    "ad": k["snippet"]["title"],
-                    "abone": int(abone) if abone and not k["statistics"].get("hiddenSubscriberCount") else None,
-                    "liste": k["contentDetails"]["relatedPlaylists"]["uploads"]}
+        for k in self.liste("channels", part="snippet,statistics,contentDetails", **secim):
+            abone = k["statistics"].get("subscriberCount")
+            bulunan[k["id"]] = {
+                "ad": k["snippet"]["title"],
+                "abone": int(abone) if abone and not k["statistics"].get("hiddenSubscriberCount") else None,
+                "liste": k["contentDetails"]["relatedPlaylists"]["uploads"]}
         return bulunan
+
+    def yuklemeler(self, liste):
+        """Kanalın son 50 videosu, ham haliyle."""
+        idler = [o["contentDetails"]["videoId"] for o in
+                 self.liste("playlistItems", part="contentDetails", playlistId=liste)]
+        return self.liste("videos", part="snippet,statistics,contentDetails,player", maxHeight=720,
+                          id=",".join(idler)) if idler else []
 
     def videolar(self, kanallar):
         """Konuya uyan kanalların puanlanmış videolarını döndürür."""
         sonuc = []
-        for kimlik, bilgi in self.kanal_bilgisi(kanallar).items():
-            grup = kanallar[kimlik]
-            idler = [o["contentDetails"]["videoId"] for o in
-                     self.liste("playlistItems", part="contentDetails", playlistId=bilgi["liste"])]
-            ham = self.liste("videos", part="snippet,statistics,contentDetails,player", maxHeight=720,
-                             id=",".join(idler)) if idler else []
+        bilgiler = {}
+        for parca in parcala([k for k, b in kanallar.items() if not b.get("elendi")]):
+            bilgiler |= self.kanal_bilgisi(id=",".join(parca))
+        for kimlik, bilgi in bilgiler.items():
+            grup, ham = kanallar[kimlik], self.yuklemeler(bilgi["liste"])
             anahtarlar = CONFIG["kategoriler"][grup["kategori"]][grup["bolge"]]["anahtarlar"]
             uyan = sum(konuya_uyar(v["snippet"], anahtarlar, grup["bolge"]) for v in ham)
             if not ham or uyan / len(ham) < AYAR["kanal_konu_orani"]:

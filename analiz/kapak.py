@@ -1,14 +1,12 @@
 """Başlık ve kapakları Gemini ile etiketler."""
 import base64
 import json
-import time
 from collections import defaultdict
 from itertools import chain, zip_longest
 
 from .ortak import AYAR
 from .youtube import parcala
 
-ADRES = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
 SECENEKLER = {
     "Başlık kalıbı": ["merak boşluğu", "liste", "nasıl yapılır", "karşılaştırma", "uyarı", "iddia", "hikâye", "soru", "haber", "düz anlatım"],
     "Kapak teması": ["karanlık", "sinematik", "canlı renkli", "sade", "gerçek fotoğraf", "çizim", "yapay zekâ görseli"],
@@ -38,32 +36,23 @@ def sec(videolar, etiketler, adet):
     return [v for v in chain.from_iterable(zip_longest(*kuyruk.values())) if v][:adet]
 
 
-def istek_govdesi(oturum, grup):
+def istek_parcalari(oturum, grup):
     parcalar = [{"text": ISTEK}]
     for sira, v in enumerate(grup):
         gorsel = oturum.get(f"https://i.ytimg.com/vi/{v['id']}/mqdefault.jpg", timeout=30)
         if gorsel.ok:
             parcalar += [{"text": f"Sıra {sira}. Başlık: {json.dumps(v['baslik'], ensure_ascii=False)}"},
                          {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(gorsel.content).decode()}}]
-    return {"contents": [{"parts": parcalar}],
-            "generationConfig": {"temperature": 0, "response_mime_type": "application/json", "response_schema": SEMA}}
+    return parcalar
 
 
 def etiketle(gemini, gorsel_oturumu, videolar, etiketler):
-    """Etiketleri yerinde günceller. Sınır dolunca durur, kalanlar ertesi güne kalır."""
+    """Etiketleri yerinde günceller, sınır dolunca durur, kalanlar ertesi güne kalır."""
     boy = AYAR["gemini_kapak_sayisi"]
-    for grup in parcala(sec(videolar, etiketler, boy * AYAR["gemini_gunluk_istek"]), boy):
-        yanit = gemini.post(ADRES.format(AYAR["gemini_model"]), json=istek_govdesi(gorsel_oturumu, grup), timeout=120)
-        if not yanit.ok:
-            print(f"Gemini durdu ({yanit.status_code}): {yanit.text[:300]}")
+    for grup in parcala(sec(videolar, etiketler, boy * gemini.kalan), boy):
+        if not gemini.kalan:
             return
-        try:
-            kayitlar = json.loads(yanit.json()["candidates"][0]["content"]["parts"][0]["text"])
-        except (KeyError, IndexError, ValueError):
-            print("Gemini yanıtı okunamadı, grup atlandı")
-            continue
-        for kayit in kayitlar:
+        for kayit in gemini.sor(istek_parcalari(gorsel_oturumu, grup), SEMA) or []:
             sira = kayit.pop("sira", -1)
             if 0 <= sira < len(grup):
                 etiketler[grup[sira]["id"]] = kayit
-        time.sleep(AYAR["gemini_bekleme_sn"])

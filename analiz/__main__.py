@@ -1,5 +1,6 @@
 import os
 
+from .gemini import Gemini
 from .kapak import etiketle
 from .ortak import oku, oturum, yaz
 from .rapor import olustur
@@ -10,12 +11,12 @@ KANALLAR, ETIKETLER = "veri/kanallar.json", "veri/etiketler.json"
 
 def calistir(youtube_oturumu, gemini_oturumu, gorsel_oturumu):
     kanallar, etiketler = oku(KANALLAR), oku(ETIKETLER)
-    youtube = YouTube(youtube_oturumu)
+    youtube, gemini = YouTube(youtube_oturumu), Gemini(gemini_oturumu)
     youtube.kanal_kesfet(kanallar)
     videolar = youtube.videolar(kanallar)
     guncel = {v["id"] for v in videolar}
     etiketler = {k: e for k, e in etiketler.items() if k in guncel}
-    etiketle(gemini_oturumu, gorsel_oturumu, videolar, etiketler)
+    etiketle(gemini, gorsel_oturumu, videolar, etiketler)
     yaz(KANALLAR, kanallar, 1)
     yaz(ETIKETLER, etiketler, 1)
     yaz("web/rapor.json", olustur(videolar, etiketler))

@@ -1,6 +1,6 @@
 # YouTube başlık ve kapak analizi
 
-Her gün tarih, teknoloji ve hayvan kanallarını tarar; kendi kanalının ortancasını en az 3'e katlayan videoların başlık ve kapaklarını normal videolarla kıyaslar.
+Her gün `config.json` içindeki kategorilerin kanallarını tarar; kendi kanalının ortancasını en az 3'e katlayan videoların başlık ve kapaklarını normal videolarla kıyaslar.
 
 ## Kurulum
 1. Settings → Secrets and variables → Actions: `YOUTUBE_API_KEY1` ve `GEMINI_API_KEY` ekle.

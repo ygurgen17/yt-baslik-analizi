@@ -8,7 +8,11 @@
     "min_izlenme": 1000,
     "tutan_kat": 3,
     "normal_kat": 1.5,
-    "kanal_boylari": {"küçük": [0, 50000], "orta": [50000, 500000], "büyük": [500000, null]},
+    "kanal_boylari": {
+      "küçük": [0, 50000],
+      "orta": [50000, 500000],
+      "büyük": [500000, null]
+    },
     "gemini_model": "gemini-3.5-flash-lite",
     "gemini_gunluk_istek": 40,
     "gemini_kapak_sayisi": 6,
@@ -32,11 +36,11 @@
     "Teknoloji": {
       "Türkiye": {
         "sorgular": ["teknoloji", "yapay zeka", "siber güvenlik"],
-        "anahtarlar": ["teknoloji", "yapay zeka", "siber", "hacker", "telefon", "bilgisayar", "yazılım", "robot", "chatgpt", "iphone", "android", "işlemci"]
+        "anahtarlar": ["teknoloji", "yapay zeka", "siber", "hacker", "telefon", "bilgisayar", "yazılım", "robot", "chatgpt", "iphone", "android", "işlemci", "ram\\b", "ssd", "ekran kartı", "donanım", "şifre", "dolandır"]
       },
       "Dünya": {
         "sorgular": ["technology explained", "ai tools", "cybersecurity"],
-        "anahtarlar": ["tech", "ai", "cyber", "hack", "phone", "computer", "software", "robot", "chatgpt", "android", "cpu", "gpu"]
+        "anahtarlar": ["tech", "ai\\b", "cyber", "hack", "phone", "computer", "software", "robot", "chatgpt", "android", "cpu", "gpu"]
       }
     },
     "Hayvanlar": {
@@ -47,6 +51,46 @@
       "Dünya": {
         "sorgular": ["animals", "wildlife", "cute cats and dogs"],
         "anahtarlar": ["animal", "wildlife", "cat", "dog", "pupp", "kitten", "bird", "lion", "nature", "pet", "snake"]
+      }
+    },
+    "Burç ve tarot": {
+      "Türkiye": {
+        "sorgular": ["burç yorumu", "tarot falı"],
+        "anahtarlar": ["burç", "burc", "tarot", "astroloji", "fal(ı|\\b)", "koç", "boğa", "ikizler", "yengeç", "aslan", "başak", "terazi", "akrep", "yay\\b", "oğlak", "kova", "balık"]
+      },
+      "Dünya": {
+        "sorgular": ["zodiac signs", "tarot reading"],
+        "anahtarlar": ["zodiac", "tarot", "astrolog", "horoscope", "aries", "taurus", "gemini", "cancer", "leo", "virgo", "libra", "scorpio", "sagittarius", "capricorn", "aquarius", "pisces"]
+      }
+    },
+    "Yapay zekâ araçları": {
+      "Türkiye": {
+        "sorgular": ["yapay zeka araçları", "chatgpt kullanımı"],
+        "anahtarlar": ["yapay zeka", "ai\\b", "chatgpt", "gemini", "claude", "github", "prompt", "otomasyon"]
+      },
+      "Dünya": {
+        "sorgular": ["best ai tools", "github projects"],
+        "anahtarlar": ["ai\\b", "chatgpt", "gemini", "claude", "github", "prompt", "automation", "agent", "llm"]
+      }
+    },
+    "Dönüşüm": {
+      "Türkiye": {
+        "sorgular": ["öncesi sonrası dönüşüm", "restorasyon"],
+        "anahtarlar": ["öncesi", "sonrası", "dönüşüm", "restorasyon", "yenileme", "tamir", "temizl"]
+      },
+      "Dünya": {
+        "sorgular": ["before and after transformation", "restoration"],
+        "anahtarlar": ["before", "after", "transform", "restor", "renovat", "makeover", "clean"]
+      }
+    },
+    "Spor": {
+      "Türkiye": {
+        "sorgular": ["fitness", "evde egzersiz"],
+        "anahtarlar": ["fitness", "egzersiz", "spor", "antrenman", "kas\\b", "kilo", "gym", "vücut"]
+      },
+      "Dünya": {
+        "sorgular": ["workout", "fitness tips"],
+        "anahtarlar": ["fitness", "workout", "exercise", "gym", "muscle", "training", "fat\\b", "abs\\b"]
       }
     }
   }

@@ -9,6 +9,7 @@ from .ortak import AYAR, CONFIG
 
 TUMU = "Tümü"
 EMOJI = re.compile("[\U0001F300-\U0001FAFF\u2600-\u27BF]")
+ORNEK_ALANLARI = ("id", "baslik", "kanal", "abone", "izlenme", "begeni", "yorum", "kat")
 ORNEK, KANAL_BASI_ORNEK, MIN_TUTAN = 15, 2, 5
 
 
@@ -47,8 +48,7 @@ def ornekler(videolar, etiketler):
     for v in sorted((v for v in videolar if v["durum"] == "tutan"), key=lambda v: -v["kat"]):
         kanal[v["kanal_id"]] += 1
         if kanal[v["kanal_id"]] <= KANAL_BASI_ORNEK:
-            secilen.append({k: v[k] for k in ("id", "baslik", "kanal", "abone", "izlenme", "begeni", "yorum", "kat")}
-                           | {"etiket": etiketler.get(v["id"])})
+            secilen.append({k: v[k] for k in ORNEK_ALANLARI} | {"etiket": etiketler.get(v["id"])})
     return secilen[:ORNEK]
 
 

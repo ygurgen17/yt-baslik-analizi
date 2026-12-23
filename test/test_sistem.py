@@ -59,9 +59,12 @@ class SahteGemini:
             return Yanit({"error": "kota"}, 429)
         adet = sum("inline_data" in p for p in json["contents"][0]["parts"])
         r = random.Random(self.istek)
-        metin = globals()["json"].dumps([{"sira": i, "Vurgu": ["ok"], "soru": "Neden?",
+        return self.yanit([{"sira": i, "Vurgu": ["ok"], "soru": "Neden?",
                                           **{a: r.choice(d) for a, d in SECENEKLER.items()}} for i in range(adet)])
-        return Yanit({"candidates": [{"content": {"parts": [{"text": metin}]}}]})
+
+    @staticmethod
+    def yanit(veri):
+        return Yanit({"candidates": [{"content": {"parts": [{"text": json.dumps(veri)}]}}]})
 
 
 class SahteGorsel:
@@ -79,7 +82,7 @@ class Test(unittest.TestCase):
             rapor, etiketler, kanallar = self.calistir(SahteGemini(sinir=3))
             self.assertEqual(len(etiketler), 18)
             self.assertTrue(all(b.get("elendi") for k, b in kanallar.items() if k.startswith("K0")))
-            self.assertEqual(len(rapor["gruplar"]), 48)
+            self.assertEqual(len(rapor["gruplar"]), 112)
             grup = rapor["gruplar"]["Tarih|Türkiye|Uzun|Tümü"]
             self.assertEqual((grup["kanal"], grup["video"], grup["tutan"]), (15, 150, 15))
             soru = next(x for x in grup["baslik"]["Başlık öğesi"] if x["deger"] == "soru işareti")
@@ -92,12 +95,21 @@ class Test(unittest.TestCase):
         YouTube(SahteYouTube()).kanal_kesfet(kanallar)
         self.assertIn("K1-tarih", kanallar)
 
+    def test_arama_kotasi_dolunca_devam_eder(self):
+        class Dolu:
+            def get(self, *a, **k):
+                return Yanit({"error": "quotaExceeded"}, 403)
+        kanallar = {}
+        YouTube(Dolu()).kanal_kesfet(kanallar)
+        self.assertEqual(kanallar, {})
+
     def test_sure(self):
         self.assertEqual([sure_sn(s) for s in ("PT45S", "PT1H2M", "P1DT1S", "P0D")], [45, 3720, 86401, 0])
 
     def test_konu(self):
         self.assertTrue(konuya_uyar({"title": "TARİHİN SIRLARI"}, ["tarih"], "Türkiye"))
         self.assertFalse(konuya_uyar({"title": "Education tips"}, ["cat"], "Dünya"))
+        self.assertFalse(konuya_uyar({"title": "Air travel"}, ["ai\\b"], "Dünya"))
 
     def test_az_videolu_kanal_puanlanmaz(self):
         self.assertEqual(puanla([{"tur": "Uzun", "izlenme": 10}] * 3), [])
