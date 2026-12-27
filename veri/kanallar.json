@@ -7283,7 +7283,8 @@
  },
  "UCgAakklbDhbtMibtZdlTwcw": {
   "kategori": "Dönüşüm",
-  "bolge": "Dünya"
+  "bolge": "Dünya",
+  "elendi": true
  },
  "UCi4VM4wKYYI-TvNQFZQeJsg": {
   "kategori": "Dönüşüm",
@@ -7890,7 +7891,8 @@
  },
  "UCdn3XKRFQDBG4g2WxcZkPTw": {
   "kategori": "Burç ve tarot",
-  "bolge": "Dünya"
+  "bolge": "Dünya",
+  "elendi": true
  },
  "UCkqc4ordmB8qIpP3FtWZ5uA": {
   "kategori": "Burç ve tarot",
@@ -8173,6 +8175,402 @@
   "elendi": true
  },
  "UCj81NN6-XYDPReKJqlt37ow": {
+  "kategori": "Tarih",
+  "bolge": "Türkiye",
+  "elendi": true
+ },
+ "UCYw3k3eQAlNTZjqP6syxhrQ": {
+  "kategori": "Dönüşüm",
+  "bolge": "Türkiye",
+  "elendi": true
+ },
+ "UCa3MSsK7W9U3A4RorbR1lJw": {
+  "kategori": "Dönüşüm",
+  "bolge": "Türkiye",
+  "elendi": true
+ },
+ "UCFb918sebGlWCDvApT8LcrA": {
+  "kategori": "Burç ve tarot",
+  "bolge": "Türkiye"
+ },
+ "UCSCpshwN5GdeThoS7sZ8Y2A": {
+  "kategori": "Burç ve tarot",
+  "bolge": "Türkiye"
+ },
+ "UC_zEZU8YxVNxx1W8Er1-V7w": {
+  "kategori": "Burç ve tarot",
+  "bolge": "Türkiye",
+  "elendi": true
+ },
+ "UCzRGHz7FTJ_1v8n0KboSzVg": {
+  "kategori": "Burç ve tarot",
+  "bolge": "Türkiye"
+ },
+ "UCXao45aSQ9ZCbwHspwYLAVw": {
+  "kategori": "Burç ve tarot",
+  "bolge": "Türkiye"
+ },
+ "UCKVckM1_iz4Oi6DM6e4cosA": {
+  "kategori": "Hayvanlar",
+  "bolge": "Türkiye",
+  "elendi": true
+ },
+ "UCLWzDVC7uNlWPXvCDADLchA": {
+  "kategori": "Hayvanlar",
+  "bolge": "Türkiye"
+ },
+ "UCqjsy7bpWEaGSm7J9yu3FYQ": {
+  "kategori": "Hayvanlar",
+  "bolge": "Türkiye"
+ },
+ "UCd4H9ILtuig3O7lJxNlfT_A": {
+  "kategori": "Hayvanlar",
+  "bolge": "Türkiye"
+ },
+ "UCJQzth7BYGUNR_Nk-L0WTMA": {
+  "kategori": "Hayvanlar",
+  "bolge": "Türkiye"
+ },
+ "UCG6DK-x1Fi8G4LpCGgGl1lA": {
+  "kategori": "Hayvanlar",
+  "bolge": "Türkiye"
+ },
+ "UCx5xDQTdgKzppOcataux71w": {
+  "kategori": "Hayvanlar",
+  "bolge": "Türkiye"
+ },
+ "UCb-2mmqpx7n7ng7uQXfCt4g": {
+  "kategori": "Hayvanlar",
+  "bolge": "Türkiye",
+  "elendi": true
+ },
+ "UCUlsSgdTzz_tMZ_XByPKcVQ": {
+  "kategori": "Hayvanlar",
+  "bolge": "Türkiye",
+  "elendi": true
+ },
+ "UCj6ap5a0C76jBrZqf8N2HNg": {
+  "kategori": "Hayvanlar",
+  "bolge": "Türkiye"
+ },
+ "UCPk-GxacpMdeT05eDZHnrEA": {
+  "kategori": "Hayvanlar",
+  "bolge": "Türkiye"
+ },
+ "UC1kheGTu8K1WVa2pEbcwCRw": {
+  "kategori": "Hayvanlar",
+  "bolge": "Türkiye",
+  "elendi": true
+ },
+ "UCIiqPZowuBnc_NsDPNtPZ3w": {
+  "kategori": "Spor",
+  "bolge": "Türkiye",
+  "elendi": true
+ },
+ "UCPQKqC2ZWkEaVJFyQChQZHw": {
+  "kategori": "Spor",
+  "bolge": "Türkiye",
+  "elendi": true
+ },
+ "UCkmw8JgDZy3NAyHEtUGpdhg": {
+  "kategori": "Spor",
+  "bolge": "Türkiye"
+ },
+ "UCqFzWxSCi39LnW1JKFR3efg": {
+  "kategori": "Spor",
+  "bolge": "Türkiye",
+  "elendi": true
+ },
+ "UCVVeUMdIuPja95cCyKNZidg": {
+  "kategori": "Spor",
+  "bolge": "Türkiye",
+  "elendi": true
+ },
+ "UCDunp3yW9Yp6cWcOv3wn-cg": {
+  "kategori": "Spor",
+  "bolge": "Türkiye",
+  "elendi": true
+ },
+ "UCdonkDlAiBW8Vsu7jtH2CYQ": {
+  "kategori": "Spor",
+  "bolge": "Türkiye",
+  "elendi": true
+ },
+ "UC4B41SBeGEfDvvo1IGK9XJg": {
+  "kategori": "Spor",
+  "bolge": "Türkiye"
+ },
+ "UCbhoT8CIH2ieh-2mmlRJhwg": {
+  "kategori": "Spor",
+  "bolge": "Türkiye",
+  "elendi": true
+ },
+ "UCQTgnAwu11kaUn2ETgp60kg": {
+  "kategori": "Spor",
+  "bolge": "Türkiye"
+ },
+ "UCkGIblYJPkMxja7aYZ85RAg": {
+  "kategori": "Spor",
+  "bolge": "Türkiye"
+ },
+ "UC3IZMLcE-98q281-C8_xeiA": {
+  "kategori": "Burç ve tarot",
+  "bolge": "Dünya"
+ },
+ "UCr5VQeISyfF35j6ZUchwwZA": {
+  "kategori": "Burç ve tarot",
+  "bolge": "Dünya"
+ },
+ "UCYUxdK9N2GtTBVTTsBcRxAw": {
+  "kategori": "Burç ve tarot",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UCv-Pg0rAiiEhKYFVKg8E7JQ": {
+  "kategori": "Burç ve tarot",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UC3frSNABrbmrHILpYZknPhw": {
+  "kategori": "Burç ve tarot",
+  "bolge": "Dünya"
+ },
+ "UCwC7l1zRI-OBKoFqP74FZDA": {
+  "kategori": "Burç ve tarot",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UCQ_9VvkzGS7w1NBWc_ep4gg": {
+  "kategori": "Burç ve tarot",
+  "bolge": "Dünya"
+ },
+ "UCGihMwBHDISvvF0l5AhQRvQ": {
+  "kategori": "Burç ve tarot",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UClrjydFlDhy5cgR8_LmS6Vg": {
+  "kategori": "Burç ve tarot",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UCcwY5XZlQg9OTBtDZoxYnIg": {
+  "kategori": "Burç ve tarot",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UC4S4QRpWGhWe3HeIylJR6Kw": {
+  "kategori": "Dönüşüm",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UC0Mj1spf6PfMOw2XZ30RDsA": {
+  "kategori": "Dönüşüm",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UCvyAUp18aIL2PlK5Z-QaAAA": {
+  "kategori": "Dönüşüm",
+  "bolge": "Dünya"
+ },
+ "UCPvmiDTH-OVe5MxIr3L5k4Q": {
+  "kategori": "Dönüşüm",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UC9FUNVqNJ-TplVg6bZmwjKA": {
+  "kategori": "Dönüşüm",
+  "bolge": "Dünya"
+ },
+ "UCqR_2KFrwhNPQ6Ena8guvbw": {
+  "kategori": "Dönüşüm",
+  "bolge": "Dünya"
+ },
+ "UC0-MiyUC5BfS_AQPuWiPihA": {
+  "kategori": "Dönüşüm",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UCy6yf58ANPri2ADxmwyHxUQ": {
+  "kategori": "Dönüşüm",
+  "bolge": "Dünya"
+ },
+ "UCpUeQLvFER76yj_z8640bfQ": {
+  "kategori": "Dönüşüm",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UC5jJimOGN26PynguLotuWnA": {
+  "kategori": "Teknoloji",
+  "bolge": "Türkiye",
+  "elendi": true
+ },
+ "UC9VfUlFxDc7wDj9tSvzc73A": {
+  "kategori": "Teknoloji",
+  "bolge": "Türkiye",
+  "elendi": true
+ },
+ "UCkTs9eagZuAIAIn5pFtn68Q": {
+  "kategori": "Teknoloji",
+  "bolge": "Türkiye"
+ },
+ "UCfzw0Kxh8zNw7UYSldZHMfw": {
+  "kategori": "Teknoloji",
+  "bolge": "Türkiye"
+ },
+ "UCytDveKbW9N7kyPbdT6EauQ": {
+  "kategori": "Teknoloji",
+  "bolge": "Türkiye",
+  "elendi": true
+ },
+ "UCYqlWcuG9fBTQ7qSFPWBuNQ": {
+  "kategori": "Teknoloji",
+  "bolge": "Türkiye",
+  "elendi": true
+ },
+ "UClgMq9nNPTgHmKWM_8d3F-Q": {
+  "kategori": "Teknoloji",
+  "bolge": "Türkiye",
+  "elendi": true
+ },
+ "UCNgY5-2aSWmWZKEQB1gGvnw": {
+  "kategori": "Teknoloji",
+  "bolge": "Türkiye",
+  "elendi": true
+ },
+ "UCUZiO-OCIy4bJMmJdczFbMg": {
+  "kategori": "Teknoloji",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UCKjXNMWWCDvMg2VNsPNiLnQ": {
+  "kategori": "Teknoloji",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UC3vQxX-BdtdoqRZndfhozOQ": {
+  "kategori": "Teknoloji",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UCMJqtFKwT3XlP1ZckWawCOw": {
+  "kategori": "Teknoloji",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UC7p20t6agcMt2RaY3HzhBPA": {
+  "kategori": "Teknoloji",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UCxE_dR6tutuJdSDukgLQ9WQ": {
+  "kategori": "Teknoloji",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UC9fxA9PQCyHEok6oypQSZdQ": {
+  "kategori": "Teknoloji",
+  "bolge": "Dünya"
+ },
+ "UCwYUNsNbjKrsjXKWq_slJpg": {
+  "kategori": "Teknoloji",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UC_ZwEBGkeba_3S7Xn2CTMiw": {
+  "kategori": "Tarih",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UCtUQ5weGyF_LYtdENnVOAcA": {
+  "kategori": "Tarih",
+  "bolge": "Dünya"
+ },
+ "UC9k6Zacmmp23bzG_bAI6sGg": {
+  "kategori": "Tarih",
+  "bolge": "Dünya"
+ },
+ "UC31LRZ1DCQov4oyDbNj9GrA": {
+  "kategori": "Tarih",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UC-oioIwLj60FWNKYFjsfrrw": {
+  "kategori": "Tarih",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UC6WbEGVLnIQJX48gVn9Q3cQ": {
+  "kategori": "Tarih",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UCMJxU8iICBiXHdtbAA7YOMg": {
+  "kategori": "Tarih",
+  "bolge": "Dünya"
+ },
+ "UCvVdwXAheMxpeDs3E0RDv9A": {
+  "kategori": "Yapay zekâ araçları",
+  "bolge": "Türkiye"
+ },
+ "UCo6ae0jNEqPqhlwxTJtslMQ": {
+  "kategori": "Yapay zekâ araçları",
+  "bolge": "Türkiye"
+ },
+ "UCEa0dmLJnmjMqTFPGk2LDxw": {
+  "kategori": "Yapay zekâ araçları",
+  "bolge": "Türkiye"
+ },
+ "UCw4xBju4WICcRHipwpY1bUg": {
+  "kategori": "Yapay zekâ araçları",
+  "bolge": "Türkiye",
+  "elendi": true
+ },
+ "UCM6IEbvwqslhKI3kHUs0mvQ": {
+  "kategori": "Yapay zekâ araçları",
+  "bolge": "Türkiye"
+ },
+ "UCLvLvHlnxKx8SOZYvMegHaw": {
+  "kategori": "Hayvanlar",
+  "bolge": "Dünya"
+ },
+ "UCrCVvFq1Ep4qMQ9JTkJSmYA": {
+  "kategori": "Hayvanlar",
+  "bolge": "Dünya"
+ },
+ "UCxySrMdLjOz0N6PEV8giVmw": {
+  "kategori": "Hayvanlar",
+  "bolge": "Dünya"
+ },
+ "UC_zRsa0t8aV7OV4fLTqBESg": {
+  "kategori": "Hayvanlar",
+  "bolge": "Dünya"
+ },
+ "UCVV91VfHrQLzSZ0St7o84AQ": {
+  "kategori": "Spor",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UCGKvB6fhcSCE2OXeFdqE2_A": {
+  "kategori": "Spor",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UC1n3mioY8-uOvDG3hlBFlkQ": {
+  "kategori": "Spor",
+  "bolge": "Dünya"
+ },
+ "UCWrNHYVwFmHEP3VkG0WgQRg": {
+  "kategori": "Yapay zekâ araçları",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UC82bPBmx-R4ntQoGwat_mow": {
+  "kategori": "Yapay zekâ araçları",
+  "bolge": "Dünya",
+  "elendi": true
+ },
+ "UCW1DtSjySKdcf2WJWdZcmYw": {
   "kategori": "Tarih",
   "bolge": "Türkiye",
   "elendi": true
