@@ -1214,16 +1214,6 @@
   "Vurgu": [],
   "soru": "Yeniçeri ocağı nasıl yıkıldı?"
  },
- "0f21dPSbYjQ": {
-  "Başlık kalıbı": "liste",
-  "Kapak teması": "gerçek fotoğraf",
-  "Kapak düzeni": "geniş sahne",
-  "Ana öğenin yeri": "tüm kare",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "yok",
-  "Vurgu": [],
-  "soru": "Tavus kuşları büyüdükçe nasıl değişir?"
- },
  "001puAe_KJo": {
   "Başlık kalıbı": "iddia",
   "Kapak teması": "canlı renkli",
@@ -2109,16 +2099,6 @@
   "Vurgu": [],
   "soru": "Claude için ücretsiz Spotify Wrapped nasıl yapılır?"
  },
- "-FPdSon1ynI": {
-  "Başlık kalıbı": "liste",
-  "Kapak teması": "canlı renkli",
-  "Kapak düzeni": "kolaj",
-  "Ana öğenin yeri": "tüm kare",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "sakin",
-  "Vurgu": [],
-  "soru": "Esneklik için hangi yoga hareketleri yapılmalı?"
- },
  "-FX6x_JN2Rc": {
   "Başlık kalıbı": "iddia",
   "Kapak teması": "sinematik",
@@ -2237,16 +2217,6 @@
   "Yüz": "sakin",
   "Vurgu": [],
   "soru": "Sonuçlar nasıl değişti?"
- },
- "0_7aATeFVBc": {
-  "Başlık kalıbı": "merak boşluğu",
-  "Kapak teması": "sinematik",
-  "Kapak düzeni": "tek odak",
-  "Ana öğenin yeri": "orta",
-  "Kapak yazısı": "yok",
-  "Yüz": "güçlü ifade",
-  "Vurgu": [],
-  "soru": "Güneş enerjisiyle araba nasıl gider?"
  },
  "0hxiXIy3Z-Y": {
   "Başlık kalıbı": "liste",
@@ -2624,19 +2594,6 @@
   ],
   "soru": "En ilginç böcek anıları sıralamasında ilk sırada ne var?"
  },
- "0mLfW3kbHfI": {
-  "Başlık kalıbı": "merak boşluğu",
-  "Kapak teması": "gerçek fotoğraf",
-  "Kapak düzeni": "kolaj",
-  "Ana öğenin yeri": "orta",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "yok",
-  "Vurgu": [
-   "daire",
-   "ok"
-  ],
-  "soru": "Toprak altında hangi kayıp hazineler bulundu?"
- },
  "-VLhTrBvUMA": {
   "Başlık kalıbı": "hikâye",
   "Kapak teması": "sinematik",
@@ -2700,16 +2657,6 @@
    "ok"
   ],
   "soru": "Hayvanlar büyüdükçe nasıl değişir?"
- },
- "0gB2NSY5kco": {
-  "Başlık kalıbı": "iddia",
-  "Kapak teması": "karanlık",
-  "Kapak düzeni": "tek odak",
-  "Ana öğenin yeri": "orta",
-  "Kapak yazısı": "yok",
-  "Yüz": "sakin",
-  "Vurgu": [],
-  "soru": "Eski iPod'lara iOS nasıl yüklenir?"
  },
  "12dmSAGI5AQ": {
   "Başlık kalıbı": "soru",
@@ -2822,16 +2769,6 @@
   "Yüz": "güçlü ifade",
   "Vurgu": [],
   "soru": "YouTube'da tüm dillerde seslendirme nasıl yapılır?"
- },
- "oZTTXjswCjY": {
-  "Başlık kalıbı": "nasıl yapılır",
-  "Kapak teması": "sade",
-  "Kapak düzeni": "tek odak",
-  "Ana öğenin yeri": "orta",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "sakin",
-  "Vurgu": [],
-  "soru": "Kumanda dağınıklığı nasıl önlenir?"
  },
  "aFLGmT-RBtE": {
   "Başlık kalıbı": "hikâye",
@@ -3404,18 +3341,6 @@
   "Vurgu": [],
   "soru": "Bu hafta burcumu neler bekliyor?"
  },
- "1mGOEjEK2y0": {
-  "Başlık kalıbı": "merak boşluğu",
-  "Kapak teması": "gerçek fotoğraf",
-  "Kapak düzeni": "önce/sonra",
-  "Ana öğenin yeri": "tüm kare",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "yok",
-  "Vurgu": [
-   "parlama"
-  ],
-  "soru": "Bahçe nasıl bu kadar değişti?"
- },
  "0SFKD0xkdR8": {
   "Başlık kalıbı": "iddia",
   "Kapak teması": "sade",
@@ -3659,18 +3584,6 @@
   "Yüz": "güçlü ifade",
   "Vurgu": [],
   "soru": "Yavuz Sultan Selim tahta nasıl çıktı?"
- },
- "gJve-9qY50s": {
-  "Başlık kalıbı": "uyarı",
-  "Kapak teması": "canlı renkli",
-  "Kapak düzeni": "ikiye bölünmüş",
-  "Ana öğenin yeri": "sağ",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "güçlü ifade",
-  "Vurgu": [
-   "parlama"
-  ],
-  "soru": "Dünyayı bekleyen büyük tehlike ne?"
  },
  "hqgTQmyH1R4": {
   "Başlık kalıbı": "merak boşluğu",
@@ -4015,16 +3928,6 @@
   "Yüz": "yok",
   "Vurgu": [],
   "soru": "Yengeç burcunu 2027 yılında neler bekliyor?"
- },
- "-1KHY6ekJwQ": {
-  "Başlık kalıbı": "soru",
-  "Kapak teması": "yapay zekâ görseli",
-  "Kapak düzeni": "kolaj",
-  "Ana öğenin yeri": "sol",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "sakin",
-  "Vurgu": [],
-  "soru": "Evren sizi hangi sürprizlere hazırlıyor?"
  },
  "-2YYIijuZ1o": {
   "Başlık kalıbı": "karşılaştırma",
@@ -4627,16 +4530,6 @@
   ],
   "soru": "Claude Meetings nasıl kullanılır?"
  },
- "-z1_KWYc1fc": {
-  "Başlık kalıbı": "soru",
-  "Kapak teması": "gerçek fotoğraf",
-  "Kapak düzeni": "ikiye bölünmüş",
-  "Ana öğenin yeri": "orta",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "sakin",
-  "Vurgu": [],
-  "soru": "İnönü halka neyi anlatamadı?"
- },
  "-CwuXrrSaA4": {
   "Başlık kalıbı": "nasıl yapılır",
   "Kapak teması": "karanlık",
@@ -4668,16 +4561,6 @@
    "parlama"
   ],
   "soru": "Irak ordusu neden harekete geçti?"
- },
- "03sZLYx02sE": {
-  "Başlık kalıbı": "düz anlatım",
-  "Kapak teması": "gerçek fotoğraf",
-  "Kapak düzeni": "tek odak",
-  "Ana öğenin yeri": "orta",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "sakin",
-  "Vurgu": [],
-  "soru": "Bu köpek ninja kıyafetiyle ne yapıyor?"
  },
  "0L_IGH4JZ28": {
   "Başlık kalıbı": "merak boşluğu",
@@ -4866,16 +4749,6 @@
   "Yüz": "sakin",
   "Vurgu": [],
   "soru": "Normal bilgisayarınla yapay zekâ çalıştırabilir misin?"
- },
- "MU3muX6O2GE": {
-  "Başlık kalıbı": "karşılaştırma",
-  "Kapak teması": "gerçek fotoğraf",
-  "Kapak düzeni": "önce/sonra",
-  "Ana öğenin yeri": "orta",
-  "Kapak yazısı": "1-3 kelime",
-  "Yüz": "sakin",
-  "Vurgu": [],
-  "soru": "Göz ameliyatı sonucu nasıl değişti?"
  },
  "qI5G8e5QsN8": {
   "Başlık kalıbı": "liste",
@@ -5299,18 +5172,6 @@
   "Vurgu": [],
   "soru": "Karanlıkta araba tamiri nasıl yapılır?"
  },
- "1uSFp3sylm4": {
-  "Başlık kalıbı": "iddia",
-  "Kapak teması": "canlı renkli",
-  "Kapak düzeni": "ikiye bölünmüş",
-  "Ana öğenin yeri": "sağ",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "güçlü ifade",
-  "Vurgu": [
-   "parlama"
-  ],
-  "soru": "Yapay zeka için Rust gerçekten abartıldı mı?"
- },
  "4ptM76gUSnI": {
   "Başlık kalıbı": "nasıl yapılır",
   "Kapak teması": "canlı renkli",
@@ -5546,16 +5407,6 @@
   "Yüz": "sakin",
   "Vurgu": [],
   "soru": "Çizgi filmdeki inek ne ses çıkarıyor?"
- },
- "iiKupXRF5tU": {
-  "Başlık kalıbı": "iddia",
-  "Kapak teması": "sinematik",
-  "Kapak düzeni": "kolaj",
-  "Ana öğenin yeri": "tüm kare",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "güçlü ifade",
-  "Vurgu": [],
-  "soru": "Osmanlı döneminde hangi lider kılık değiştirdi?"
  },
  "lmxsgTwbBAg": {
   "Başlık kalıbı": "uyarı",
@@ -6611,16 +6462,6 @@
   ],
   "soru": "Kutudan dökülen çimento ile ne yapılıyor?"
  },
- "yW5jUpNi8D0": {
-  "Başlık kalıbı": "düz anlatım",
-  "Kapak teması": "gerçek fotoğraf",
-  "Kapak düzeni": "tek odak",
-  "Ana öğenin yeri": "orta",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "güçlü ifade",
-  "Vurgu": [],
-  "soru": "Bu fal kartları ne anlama geliyor?"
- },
  "LWjMLq2NrR4": {
   "Başlık kalıbı": "hikâye",
   "Kapak teması": "çizim",
@@ -6729,18 +6570,6 @@
    "daire"
   ],
   "soru": "2027 yılında en şanslı burçlar hangileri?"
- },
- "Eg3J4k4xNEs": {
-  "Başlık kalıbı": "merak boşluğu",
-  "Kapak teması": "sinematik",
-  "Kapak düzeni": "kolaj",
-  "Ana öğenin yeri": "tüm kare",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "güçlü ifade",
-  "Vurgu": [
-   "parlama"
-  ],
-  "soru": "2026 yılının en şoke edici keşifleri neler?"
  },
  "wrIrsedxQyQ": {
   "Başlık kalıbı": "soru",
@@ -7538,19 +7367,6 @@
   "Vurgu": [],
   "soru": "2027 Yılında ne olacak?"
  },
- "2VEAuJXPfT4": {
-  "Başlık kalıbı": "iddia",
-  "Kapak teması": "sinematik",
-  "Kapak düzeni": "kolaj",
-  "Ana öğenin yeri": "orta",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "güçlü ifade",
-  "Vurgu": [
-   "daire",
-   "parlama"
-  ],
-  "soru": "GTA 6 gerçekten başarısız mı oldu?"
- },
  "4TxtAv6-dW8": {
   "Başlık kalıbı": "karşılaştırma",
   "Kapak teması": "sinematik",
@@ -7777,18 +7593,6 @@
    "ok"
   ],
   "soru": "Fark etmeden hangi hayvanları yiyoruz?"
- },
- "hYZR28UZfD8": {
-  "Başlık kalıbı": "nasıl yapılır",
-  "Kapak teması": "sinematik",
-  "Kapak düzeni": "önce/sonra",
-  "Ana öğenin yeri": "sağ",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "güçlü ifade",
-  "Vurgu": [
-   "ok"
-  ],
-  "soru": "Yapay zekayla nasıl e-ticaret sitesi kurulur?"
  },
  "oFaXHWxeEmg": {
   "Başlık kalıbı": "merak boşluğu",
@@ -8646,16 +8450,6 @@
   ],
   "soru": "Koç burcunu bu hafta ne bekliyor?"
  },
- "-GTEn5A_uPA": {
-  "Başlık kalıbı": "karşılaştırma",
-  "Kapak teması": "çizim",
-  "Kapak düzeni": "önce/sonra",
-  "Ana öğenin yeri": "orta",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "yok",
-  "Vurgu": [],
-  "soru": "Hangisi daha şanslı?"
- },
  "-HKl7avo-tQ": {
   "Başlık kalıbı": "haber",
   "Kapak teması": "karanlık",
@@ -9083,16 +8877,6 @@
   ],
   "soru": "Savaştan kaçmak için hangi ülkeyi terk etmelisiniz?"
  },
- "UyYWh2BcZYA": {
-  "Başlık kalıbı": "düz anlatım",
-  "Kapak teması": "sade",
-  "Kapak düzeni": "tek odak",
-  "Ana öğenin yeri": "orta",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "yok",
-  "Vurgu": [],
-  "soru": "Bu futbol kanalı ne kadar izlendi?"
- },
  "1zagXBtzp_A": {
   "Başlık kalıbı": "haber",
   "Kapak teması": "canlı renkli",
@@ -9128,16 +8912,6 @@
    "ok"
   ],
   "soru": "Dünyanın en gereksiz ürünleri hangileri?"
- },
- "0KU29C1sc7I": {
-  "Başlık kalıbı": "hikâye",
-  "Kapak teması": "gerçek fotoğraf",
-  "Kapak düzeni": "tek odak",
-  "Ana öğenin yeri": "orta",
-  "Kapak yazısı": "yok",
-  "Yüz": "sakin",
-  "Vurgu": [],
-  "soru": "Tavuk kartala karşı yavrularını koruyabilecek mi?"
  },
  "-WFOWM43348": {
   "Başlık kalıbı": "düz anlatım",
@@ -9837,18 +9611,6 @@
   "Vurgu": [],
   "soru": "Tek komutla pazarlama ekibi nasıl kurulur?"
  },
- "3lBn0Ejfk0A": {
-  "Başlık kalıbı": "karşılaştırma",
-  "Kapak teması": "canlı renkli",
-  "Kapak düzeni": "önce/sonra",
-  "Ana öğenin yeri": "orta",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "güçlü ifade",
-  "Vurgu": [
-   "ok"
-  ],
-  "soru": "Oda dönüşümü öncesi ve sonrası nasıl bu kadar farklı?"
- },
  "27qpvXI3t0s": {
   "Başlık kalıbı": "düz anlatım",
   "Kapak teması": "canlı renkli",
@@ -10201,16 +9963,6 @@
   "Vurgu": [],
   "soru": "Hayattan ne bekliyorsunuz?"
  },
- "P1lFU8FxNR8": {
-  "Başlık kalıbı": "liste",
-  "Kapak teması": "gerçek fotoğraf",
-  "Kapak düzeni": "ikiye bölünmüş",
-  "Ana öğenin yeri": "sağ",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "sakin",
-  "Vurgu": [],
-  "soru": "Tarih etkinlikleri nasıl çözülür?"
- },
  "1-mOwv2WEq0": {
   "Başlık kalıbı": "merak boşluğu",
   "Kapak teması": "gerçek fotoğraf",
@@ -10260,16 +10012,6 @@
   "Yüz": "sakin",
   "Vurgu": [],
   "soru": "En iyi eş olan üç burç hangisi?"
- },
- "2hv4nRISvbw": {
-  "Başlık kalıbı": "haber",
-  "Kapak teması": "sade",
-  "Kapak düzeni": "tek odak",
-  "Ana öğenin yeri": "orta",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "sakin",
-  "Vurgu": [],
-  "soru": "Terazi burcunu Aralık 2026'da ne bekliyor?"
  },
  "19WBESEdqF4": {
   "Başlık kalıbı": "liste",
@@ -10334,19 +10076,6 @@
    "ok"
   ],
   "soru": "Küçük bir tilki kangalları nasıl yaraladı?"
- },
- "0l_WSze_Xc4": {
-  "Başlık kalıbı": "iddia",
-  "Kapak teması": "yapay zekâ görseli",
-  "Kapak düzeni": "tek odak",
-  "Ana öğenin yeri": "orta",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "sakin",
-  "Vurgu": [
-   "daire",
-   "parlama"
-  ],
-  "soru": "Claude LinkedIn'i gerçekten bitirdi mi?"
  },
  "0LaoexNjFQg": {
   "Başlık kalıbı": "nasıl yapılır",
@@ -11334,16 +11063,6 @@
   "Vurgu": [],
   "soru": "Doğru nefes egzersizi nasıl yapılır?"
  },
- "-mAclSg1Klo": {
-  "Başlık kalıbı": "hikâye",
-  "Kapak teması": "gerçek fotoğraf",
-  "Kapak düzeni": "tek odak",
-  "Ana öğenin yeri": "orta",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "sakin",
-  "Vurgu": [],
-  "soru": "Öksüz maymunlar nasıl kurtarıldı?"
- },
  "qJkzUtv3zgw": {
   "Başlık kalıbı": "merak boşluğu",
   "Kapak teması": "gerçek fotoğraf",
@@ -12050,18 +11769,6 @@
   "Vurgu": [],
   "soru": "Filmdeki makineler artık gerçek mi?"
  },
- "IruoJzq3VKo": {
-  "Başlık kalıbı": "merak boşluğu",
-  "Kapak teması": "canlı renkli",
-  "Kapak düzeni": "tek odak",
-  "Ana öğenin yeri": "orta",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "sakin",
-  "Vurgu": [
-   "parlama"
-  ],
-  "soru": "Claude için en iyi repo hangisi?"
- },
  "ZVIg2wrsd6s": {
   "Başlık kalıbı": "soru",
   "Kapak teması": "karanlık",
@@ -12074,16 +11781,6 @@
   ],
   "soru": "Süper dolunay haritanızda kaçıncı evde?"
  },
- "AFvpxRXHNWk": {
-  "Başlık kalıbı": "merak boşluğu",
-  "Kapak teması": "çizim",
-  "Kapak düzeni": "geniş sahne",
-  "Ana öğenin yeri": "orta",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "sakin",
-  "Vurgu": [],
-  "soru": "Doğum yıldızım hangisi?"
- },
  "H72_BAKDzOk": {
   "Başlık kalıbı": "karşılaştırma",
   "Kapak teması": "canlı renkli",
@@ -12093,16 +11790,6 @@
   "Yüz": "sakin",
   "Vurgu": [],
   "soru": "Hangisi daha büyük?"
- },
- "YzM_-_q6jhY": {
-  "Başlık kalıbı": "iddia",
-  "Kapak teması": "karanlık",
-  "Kapak düzeni": "tek odak",
-  "Ana öğenin yeri": "tüm kare",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "yok",
-  "Vurgu": [],
-  "soru": "Devletler neden çöker?"
  },
  "heT3gghoLeg": {
   "Başlık kalıbı": "merak boşluğu",
@@ -13401,16 +13088,6 @@
   "Vurgu": [],
   "soru": "Hayvanlarla uyku zamanı nasıl geçer?"
  },
- "h2Uv3P6pWyU": {
-  "Başlık kalıbı": "soru",
-  "Kapak teması": "sinematik",
-  "Kapak düzeni": "ikiye bölünmüş",
-  "Ana öğenin yeri": "sağ",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "güçlü ifade",
-  "Vurgu": [],
-  "soru": "Oğlak burcu için Satürn retrosu bitti mi?"
- },
  "-4K6h7H42hU": {
   "Başlık kalıbı": "iddia",
   "Kapak teması": "gerçek fotoğraf",
@@ -13914,16 +13591,6 @@
   "Yüz": "güçlü ifade",
   "Vurgu": [],
   "soru": "Uğur böceği ile hangi yoga hareketleri yapılır?"
- },
- "L93L_utNUrI": {
-  "Başlık kalıbı": "nasıl yapılır",
-  "Kapak teması": "canlı renkli",
-  "Kapak düzeni": "kolaj",
-  "Ana öğenin yeri": "tüm kare",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "güçlü ifade",
-  "Vurgu": [],
-  "soru": "Aşırı düşünmeye karşı hangi yoga pozları etkili?"
  },
  "3OL2rOTUsJg": {
   "Başlık kalıbı": "merak boşluğu",
@@ -15012,16 +14679,6 @@
   "Vurgu": [],
   "soru": "Bu lüks araba Sakarya'da ne arıyor?"
  },
- "RaZ292OQd6E": {
-  "Başlık kalıbı": "düz anlatım",
-  "Kapak teması": "canlı renkli",
-  "Kapak düzeni": "tek odak",
-  "Ana öğenin yeri": "orta",
-  "Kapak yazısı": "1-3 kelime",
-  "Yüz": "güçlü ifade",
-  "Vurgu": [],
-  "soru": "Rapunzel çizimi nasıl yapılır?"
- },
  "pNy3afORb2A": {
   "Başlık kalıbı": "düz anlatım",
   "Kapak teması": "gerçek fotoğraf",
@@ -15206,16 +14863,6 @@
   ],
   "soru": "Köpek nasıl bu hale geldi?"
  },
- "9F0UeC8n4vk": {
-  "Başlık kalıbı": "merak boşluğu",
-  "Kapak teması": "gerçek fotoğraf",
-  "Kapak düzeni": "tek odak",
-  "Ana öğenin yeri": "orta",
-  "Kapak yazısı": "4+ kelime",
-  "Yüz": "güçlü ifade",
-  "Vurgu": [],
-  "soru": "Bu kişi nasıl bir katil olabilir?"
- },
  "1TkqXLvQq78": {
   "Başlık kalıbı": "hikâye",
   "Kapak teması": "çizim",
@@ -15300,16 +14947,6 @@
   "Yüz": "güçlü ifade",
   "Vurgu": [],
   "soru": "Sokaktakiler burcunu biliyor mu?"
- },
- "1pCn1WvRaZY": {
-  "Başlık kalıbı": "merak boşluğu",
-  "Kapak teması": "sinematik",
-  "Kapak düzeni": "tek odak",
-  "Ana öğenin yeri": "orta",
-  "Kapak yazısı": "yok",
-  "Yüz": "yok",
-  "Vurgu": [],
-  "soru": "Elektrikli araba bataryasının içinde ne var?"
  },
  "AYi9fcGlIRQ": {
   "Başlık kalıbı": "liste",
@@ -15649,5 +15286,2474 @@
   "Yüz": "sakin",
   "Vurgu": [],
   "soru": "Oyun karakteri gibi kas yapmak mümkün mü?"
+ },
+ "g71NQP1vegg": {
+  "Başlık kalıbı": "düz anlatım",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "geniş sahne",
+  "Ana öğenin yeri": "tüm kare",
+  "Kapak yazısı": "yok",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Bu çiftlik hayvanlarının sesleri nasıldır?"
+ },
+ "yEm2az-aFA8": {
+  "Başlık kalıbı": "düz anlatım",
+  "Kapak teması": "çizim",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Sabah kahvaltısında ne içiyorsun?"
+ },
+ "hF_dFgIqDs4": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "ok",
+   "parlama"
+  ],
+  "soru": "Gizli yapay zekâ özelliklerini biliyor musun?"
+ },
+ "NkKcP4W9EIA": {
+  "Başlık kalıbı": "haber",
+  "Kapak teması": "yapay zekâ görseli",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Kâbe tarih boyunca nasıl değişti?"
+ },
+ "pJWpo8IIiTw": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "çizim",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [
+   "ok"
+  ],
+  "soru": "Klavyede kaydırarak kelime nasıl yazılır?"
+ },
+ "CPPBMoOe-SM": {
+  "Başlık kalıbı": "soru",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [
+   "parlama"
+  ],
+  "soru": "Falcı için yeterli elmasın var mı?"
+ },
+ "HbdWMURIAb0": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Köpekler hamur mu açıyor?"
+ },
+ "4nfwmwwWIcc": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Dev lastik nasıl kaldırılır?"
+ },
+ "iDttAjFDJS0": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "çizim",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Şehzade Mustafa'nın türbesini kim yaptırdı?"
+ },
+ "443u0mFzGOs": {
+  "Başlık kalıbı": "karşılaştırma",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "geniş sahne",
+  "Ana öğenin yeri": "tüm kare",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "iPhone ekran hataları ne anlama geliyor?"
+ },
+ "CvYtudxxfKU": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Göz kapağı estetiği yüzü nasıl değiştirir?"
+ },
+ "Zlp7mFHEAQI": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "yapay zekâ görseli",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Sinirlendiğinde en çok korkutan burçlar hangileri?"
+ },
+ "E2_ISS4tY74": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "geniş sahne",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Timsah avını nasıl yakalıyor?"
+ },
+ "gpmHbG_dgZA": {
+  "Başlık kalıbı": "uyarı",
+  "Kapak teması": "çizim",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Hamster yavrularına neden dokunulmaz?"
+ },
+ "kX_4nHNYSGo": {
+  "Başlık kalıbı": "düz anlatım",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "İş görüşmelerinde neler yaşanıyor?"
+ },
+ "WFo2mnTahvk": {
+  "Başlık kalıbı": "düz anlatım",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Geleceğinizde sizi ne bekliyor?"
+ },
+ "PduM5pp5Mok": {
+  "Başlık kalıbı": "soru",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [
+   "daire",
+   "parlama"
+  ],
+  "soru": "Kim daha çok baskı altında?"
+ },
+ "aTdI-zgw9R4": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "yapay zekâ görseli",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Bu ayak temizliği nasıl yapılıyor?"
+ },
+ "B-lkGXLmz6c": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "sol",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Windows ölüyor mu?"
+ },
+ "qn0AfUSHlko": {
+  "Başlık kalıbı": "haber",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Araç hala toprakta mı?"
+ },
+ "tf1zOtceZCk": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "geniş sahne",
+  "Ana öğenin yeri": "tüm kare",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Dans etmek ister misin?"
+ },
+ "vv_-tmTInG4": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "önce/sonra",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "ok"
+  ],
+  "soru": "Nasıl bu kadar değiştin?"
+ },
+ "PfsswB-n-n8": {
+  "Başlık kalıbı": "iddia",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "sol",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Kurgucun gerçekten yok mu?"
+ },
+ "IMSYKloMFrE": {
+  "Başlık kalıbı": "iddia",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "sol",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Ajanlar öldü mü?"
+ },
+ "xgA1zxWAaVY": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [
+   "parlama"
+  ],
+  "soru": "Sessizliğiniz onu gerçekten çıldırtıyor mu?"
+ },
+ "E-fqcqFlsDo": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sol",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [
+   "ok"
+  ],
+  "soru": "Mutsuzluğu bitiren o şey nedir?"
+ },
+ "1wMboYowjKM": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Amerika'ya gerçekten kim adını verdi?"
+ },
+ "-7pvh9QixDY": {
+  "Başlık kalıbı": "soru",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [
+   "parlama"
+  ],
+  "soru": "Yıldızname baktırırken ne öğrenirsin?"
+ },
+ "-ONkcEMTMew": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Kahve falı sana hangi yönü gösteriyor?"
+ },
+ "-WYeERS8A6w": {
+  "Başlık kalıbı": "hikâye",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Aslan yavrusu diğer hayvanlarla anlaşabilecek mi?"
+ },
+ "02Mxd9laijA": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Korkularını yenip duygularını paylaşabilir misin?"
+ },
+ "0Io2_H-EUMg": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [
+   "parlama"
+  ],
+  "soru": "Yumurtayı canavardan kaçırıp kaleye ulaşabilecek misin?"
+ },
+ "0P1IFOf4bk4": {
+  "Başlık kalıbı": "soru",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Ağ güvenlik duvarı varken bilgisayar neden korunmalı?"
+ },
+ "0XAdce3tAlQ": {
+  "Başlık kalıbı": "hikâye",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Yavru ayı neden kucak istiyor?"
+ },
+ "0bWvg8tqnWk": {
+  "Başlık kalıbı": "karşılaştırma",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "tüm kare",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Dosyalar hangi depolama aygıtında daha uzun süre dayanır?"
+ },
+ "0pOx5N7CkCU": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Yıkanan arabada neden beyaz lekeler kalır?"
+ },
+ "0vAtzBo-Guo": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Bu reel'i gerçekten yapay zeka mı düzenledi?"
+ },
+ "0xb1Rcklj48": {
+  "Başlık kalıbı": "karşılaştırma",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Bu vücut değişimini kısa sürede nasıl yaptı?"
+ },
+ "0zoZIi1oAas": {
+  "Başlık kalıbı": "uyarı",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "sol",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "ok",
+   "daire"
+  ],
+  "soru": "Lastikte bu hasarı görünce ne yapmalıyım?"
+ },
+ "1a3CrWTpg60": {
+  "Başlık kalıbı": "karşılaştırma",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Bu eski kapı nasıl bu kadar değişti?"
+ },
+ "1agAaFHyYbU": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "yok",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Bu uzun sakal ve saç nasıl kesilecek?"
+ },
+ "1fwH0iMjJuY": {
+  "Başlık kalıbı": "soru",
+  "Kapak teması": "çizim",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "parlama"
+  ],
+  "soru": "Yeraltındaki bu sütun gerçekten ağlıyor mu?"
+ },
+ "1kHOae2EZ8w": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "çizim",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Yapay zeka nasıl çalışır?"
+ },
+ "1oCPKzgWCcs": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Bu iskeletlerin sırrı ne?"
+ },
+ "1zNyVrp4Z1A": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Claude Opus 5.6 neler sunuyor?"
+ },
+ "2AV5fmjNl80": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "çizim",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "parlama"
+  ],
+  "soru": "Evde yağ nasıl yakılır?"
+ },
+ "2E8rX9VYPHk": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Omurganı nasıl esnetebilirsin?"
+ },
+ "2RfNbg5kg9E": {
+  "Başlık kalıbı": "karşılaştırma",
+  "Kapak teması": "çizim",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "ok"
+  ],
+  "soru": "ABD neden İngiliz güçlerini taklit etti?"
+ },
+ "2iawi06ngik": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Hakkınızda ne düşünüyorlar?"
+ },
+ "3iVfhtwfnI8": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "yapay zekâ görseli",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "ok"
+  ],
+  "soru": "Master prompt nasıl yazılır?"
+ },
+ "3mdUuZf7IrU": {
+  "Başlık kalıbı": "karşılaştırma",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "tüm kare",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Yapay zeka neden bu kadar gerçekçi?"
+ },
+ "45JOM4cvVQ4": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "çizim",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sol",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Bu animasyonda neler oluyor?"
+ },
+ "6XtPrzy8bI0": {
+  "Başlık kalıbı": "haber",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Barzani'nin Türkiye hamlesi nedir?"
+ },
+ "9Xb20MIF5JA": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "yapay zekâ görseli",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "ok"
+  ],
+  "soru": "Kediler neden bu kadar yaramaz?"
+ },
+ "O_QGRVLdwuY": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "çizim",
+  "Kapak düzeni": "geniş sahne",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "En kötü ebeveynliğe sahip hayvan hangisi?"
+ },
+ "2qer5V9Z0YA": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Kabızlığa hangi yoga hareketleri iyi gelir?"
+ },
+ "kOlMwZUuHdk": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Yapay zeka ile düğün davetiyesi nasıl yapılır?"
+ },
+ "ohypeYM2-ks": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "çizim",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Tahta neden üçüncü oğul geçti?"
+ },
+ "jIVAJmLYjBI": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "yapay zekâ görseli",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Denizaltı torpidosu gemiye nasıl çarpmaz?"
+ },
+ "d_DyEewADJw": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Ücretsiz el falı nasıl bakılır?"
+ },
+ "OQLIK9z_rfE": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Timsah ısıracak mı?"
+ },
+ "y-vEQC6OnJA": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "yok",
+  "Vurgu": [
+   "daire"
+  ],
+  "soru": "Bu hareket nasıl yapılır?"
+ },
+ "Na5bA6wau8E": {
+  "Başlık kalıbı": "düz anlatım",
+  "Kapak teması": "çizim",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Kral kim?"
+ },
+ "HNHbynWjBUI": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "tüm kare",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Android hata ekranları ne anlama gelir?"
+ },
+ "IFK0IjYMnj4": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "önce/sonra",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Ev nasıl dönüştü?"
+ },
+ "_K_j73bIdOs": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "yapay zekâ görseli",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "En zeki burç hangisi?"
+ },
+ "sut74Yo1M7c": {
+  "Başlık kalıbı": "karşılaştırma",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Bu balık piranadan daha mı tehlikeli?"
+ },
+ "uUA4B8JQCDU": {
+  "Başlık kalıbı": "iddia",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Karga buzu nasıl kırıyor?"
+ },
+ "XVZIe2LdYrE": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Yapay zeka iş görüşmesini nasıl kolaylaştırır?"
+ },
+ "66kD6OfAD9g": {
+  "Başlık kalıbı": "soru",
+  "Kapak teması": "çizim",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Sırtından vuran kişi kim?"
+ },
+ "KZ4UlPFFQU0": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Finans işlemlerini yapay zeka ile nasıl hızlandırırım?"
+ },
+ "d92RGklZck0": {
+  "Başlık kalıbı": "hikâye",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Saç kesimi sonrasında neden ağladı?"
+ },
+ "61R0HOYov1k": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Bu patlayan yapı nedir?"
+ },
+ "p9QL632MsVs": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "tüm kare",
+  "Kapak yazısı": "yok",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Hangi oda tasarımı daha güzel?"
+ },
+ "3yD_DoHffG0": {
+  "Başlık kalıbı": "haber",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "geniş sahne",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Grinch ile kim yarışıyor?"
+ },
+ "ccpRwuFL7m8": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Bu vücuda nasıl ulaşılır?"
+ },
+ "AS5oxxxNSic": {
+  "Başlık kalıbı": "iddia",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Bu küçük cihaz ne işe yarıyor?"
+ },
+ "izSnNPynvps": {
+  "Başlık kalıbı": "iddia",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [
+   "parlama"
+  ],
+  "soru": "Prompt yazma dönemi bitti mi?"
+ },
+ "wE-BVo2z2zE": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "geniş sahne",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Yarın çok önemli bir haber alacak mıyım?"
+ },
+ "pci47WAFZE8": {
+  "Başlık kalıbı": "haber",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Sultan Süleyman idam fermanını imzaladı mı?"
+ },
+ "5gXh4jSM7xE": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "bulanık arka plan"
+  ],
+  "soru": "Oyuncu neden bu kadar kötü oynadı?"
+ },
+ "0JbH9cS4cqE": {
+  "Başlık kalıbı": "iddia",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Doğum haritası burçlardan daha mı önemli?"
+ },
+ "0wuBfNutM70": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "geniş sahne",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Bana yapılan haksızlığın karşılığı ne olacak?"
+ },
+ "-kxEFqt2Yes": {
+  "Başlık kalıbı": "düz anlatım",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Bu kedi neden bu kadar ürkek?"
+ },
+ "1D4NjDHdXdU": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Göz teması kurmak istediği kişi kim?"
+ },
+ "4i-OOWMtvmY": {
+  "Başlık kalıbı": "karşılaştırma",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [
+   "daire"
+  ],
+  "soru": "Bu engelli parkurda kim kazanacak?"
+ },
+ "1LzJLXfcUN8": {
+  "Başlık kalıbı": "soru",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [
+   "daire"
+  ],
+  "soru": "Denizde işlenen suçlara kim bakar?"
+ },
+ "0rBl1cUIPRw": {
+  "Başlık kalıbı": "düz anlatım",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Yaralı köpek nasıl sağlığına kavuştu?"
+ },
+ "63NsPr-7kC0": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "daire"
+  ],
+  "soru": "Sınırsız internet kalkacak mı?"
+ },
+ "2ZnQjVxkxwU": {
+  "Başlık kalıbı": "iddia",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [
+   "parlama"
+  ],
+  "soru": "Aydınlatma mutfağın atmosferini nasıl değiştirir?"
+ },
+ "0yIe8cCtN4w": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Bu yapay zeka ne kadar hızlı?"
+ },
+ "15VqGWonnLY": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Lastik üzerinde nasıl dengede duruyor?"
+ },
+ "1uJhRav7R2Y": {
+  "Başlık kalıbı": "soru",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [
+   "parlama"
+  ],
+  "soru": "ChatGPT sırlarınızı biliyor mu?"
+ },
+ "1iQe4jo4waA": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "önce/sonra",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "ok"
+  ],
+  "soru": "Saç dönüşümü nasıl gerçekleşti?"
+ },
+ "2cBlExnEAcE": {
+  "Başlık kalıbı": "haber",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "geniş sahne",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Bu taş ev nasıl yenilendi?"
+ },
+ "1hawpv5VOLs": {
+  "Başlık kalıbı": "soru",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Padişah gerçekten ihanet etti mi?"
+ },
+ "34vkxCUG2uM": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "PDF'leri nasıl podcast olarak dinleyebilirim?"
+ },
+ "24-U-Iu8GXo": {
+  "Başlık kalıbı": "hikâye",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Bu mahkum imkansız hapishaneden nasıl kaçtı?"
+ },
+ "2MzCkYrvDaI": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "ok"
+  ],
+  "soru": "Yapay zeka ile kendimi nasıl domuza dönüştürdüm?"
+ },
+ "5MUGUVA_MH4": {
+  "Başlık kalıbı": "düz anlatım",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Bu zorlu hareketi nasıl yapabiliyor?"
+ },
+ "2FJQ_mfcC10": {
+  "Başlık kalıbı": "haber",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Bu dart oyununda nasıl 20 puan kazandık?"
+ },
+ "9T51nUfsxzM": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sol",
+  "Kapak yazısı": "yok",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Bu tarihi figürün eşi onu neden aldattı?"
+ },
+ "2mlDqyir5-8": {
+  "Başlık kalıbı": "düz anlatım",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sol",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "2027 yılında ikizler burcunu neler bekliyor?"
+ },
+ "4HKF3XvPx5I": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "bulanık arka plan"
+  ],
+  "soru": "Yapay zeka ile nasıl popüler video yapılır?"
+ },
+ "4EBreUTGtWw": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [
+   "ok"
+  ],
+  "soru": "Claude kullanarak nasıl Reels üretilir?"
+ },
+ "46IAp0T4PxM": {
+  "Başlık kalıbı": "düz anlatım",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Çocuklar için dinozor şarkısı dinlemek ister misiniz?"
+ },
+ "7-YX8dGRBp8": {
+  "Başlık kalıbı": "iddia",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Hürrem Sultan'a çarşıda ne oldu?"
+ },
+ "AOFueVHEOQU": {
+  "Başlık kalıbı": "düz anlatım",
+  "Kapak teması": "çizim",
+  "Kapak düzeni": "geniş sahne",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Çocuklar için uyku vakti geldi mi?"
+ },
+ "2nqvR3EuIU4": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "çizim",
+  "Kapak düzeni": "geniş sahne",
+  "Ana öğenin yeri": "tüm kare",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Hangi hayvanların sesleri duyuluyor?"
+ },
+ "SQ6bPW3q8y8": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Düzensiz adetler için hangi egzersizler yapılmalı?"
+ },
+ "i-J6Eaie3q8": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "ok"
+  ],
+  "soru": "Gmail hakkında kimsenin bilmediği sır nedir?"
+ },
+ "Dij7OUXzvLk": {
+  "Başlık kalıbı": "iddia",
+  "Kapak teması": "çizim",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sol",
+  "Kapak yazısı": "yok",
+  "Yüz": "sakin",
+  "Vurgu": [
+   "daire",
+   "parlama"
+  ],
+  "soru": "Büyük İskender Hindistan'da Nil'i mi buldu?"
+ },
+ "OhE_tAmNsw8": {
+  "Başlık kalıbı": "soru",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [
+   "daire"
+  ],
+  "soru": "Telefon kodları neden bu şekilde belirlenmiştir?"
+ },
+ "X5DQoLaFMjU": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [
+   "daire"
+  ],
+  "soru": "Kendime en uygun falcıyı nasıl seçerim?"
+ },
+ "PUW9ZrewArw": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "yok",
+  "Vurgu": [
+   "ok"
+  ],
+  "soru": "Devede ne oluyor?"
+ },
+ "rSOhh-fjioU": {
+  "Başlık kalıbı": "hikâye",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Bunu başarmayı nasıl başardı?"
+ },
+ "DOGTl2tf07o": {
+  "Başlık kalıbı": "iddia",
+  "Kapak teması": "çizim",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Neden kimse yer vermiyor?"
+ },
+ "xkyIZ-gZPU8": {
+  "Başlık kalıbı": "karşılaştırma",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "tüm kare",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Hangisi sahte?"
+ },
+ "Echab2egT-8": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Bu hayvan nasıl bu kadar büyüdü?"
+ },
+ "eDNayWhCkH0": {
+  "Başlık kalıbı": "soru",
+  "Kapak teması": "yapay zekâ görseli",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [
+   "parlama"
+  ],
+  "soru": "Benim mükemmel eşim kim?"
+ },
+ "9gTPlvDhpEI": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [
+   "ok",
+   "daire"
+  ],
+  "soru": "Bu karanlık deliğin dibinde ne var?"
+ },
+ "vtIi7UW1Lj4": {
+  "Başlık kalıbı": "iddia",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Deniz aslanları nasıl tuzak kuruyor?"
+ },
+ "GPp_149AXI8": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Yapay zeka iş aramayı nasıl kolaylaştırır?"
+ },
+ "j0PxCIdi8gA": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Bu ritüel hayatı nasıl değiştirir?"
+ },
+ "uyAMJGygZkY": {
+  "Başlık kalıbı": "karşılaştırma",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Hangi yapay zeka aracı nerede kullanılmalı?"
+ },
+ "zayi6nEe58U": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "sol",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Bu dönüşümün son hali nasıl görünüyor?"
+ },
+ "4fNRdUebTVk": {
+  "Başlık kalıbı": "karşılaştırma",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sol",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Hangi telefon daha mantıklı?"
+ },
+ "zs-D6O_aKhw": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "geniş sahne",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Duvara yılbaşı ağacı nasıl yapılır?"
+ },
+ "2dB_6mgofnU": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "TikTok yılbaşı dansı nasıl yapılır?"
+ },
+ "ZJxyUhG896I": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Bu dans koreografisi nasıl?"
+ },
+ "j0FOi6Y42t0": {
+  "Başlık kalıbı": "uyarı",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "ok"
+  ],
+  "soru": "Suno ile para kazanma bitti mi?"
+ },
+ "2Lx_Bgd7ILo": {
+  "Başlık kalıbı": "düz anlatım",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [
+   "ok"
+  ],
+  "soru": "GPT-6.3 Astra nedir?"
+ },
+ "hCgNRPVNFoA": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Terazi burcundaki yeni ay bize ne getiriyor?"
+ },
+ "e9xlRre_ZbM": {
+  "Başlık kalıbı": "haber",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Sanayi devrimi Osmanlı'yı nasıl değiştirdi?"
+ },
+ "_HtM2Dv6nY8": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "tüm kare",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [
+   "parlama"
+  ],
+  "soru": "2026'nın en şoke edici karşılaşması ne?"
+ },
+ "0JfLAzNX0sc": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [
+   "parlama"
+  ],
+  "soru": "Hakkında arkandan neler söyleniyor?"
+ },
+ "1Ljk_Bd8tDg": {
+  "Başlık kalıbı": "haber",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Kasım ayında yay burcunu neler bekliyor?"
+ },
+ "0oLQ_V_DJi8": {
+  "Başlık kalıbı": "düz anlatım",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "tüm kare",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Bu komik köpek ne yapıyor?"
+ },
+ "1MSdQykh2yw": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [
+   "daire"
+  ],
+  "soru": "Burcunuza uygun metal hangisi?"
+ },
+ "4q-zD8l3nbo": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "6 dakikada ince bir bel mümkün mü?"
+ },
+ "2I7GZTaeKF8": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "parlama"
+  ],
+  "soru": "Claude neden terk ediliyor?"
+ },
+ "1VCbTBrBDAA": {
+  "Başlık kalıbı": "düz anlatım",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Köyde soba başında huzurlu bir akşam mı?"
+ },
+ "6PoicpBKngM": {
+  "Başlık kalıbı": "haber",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "sol",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "büyütme"
+  ],
+  "soru": "Film sonrasında neden milyonlarca iade istendi?"
+ },
+ "3_fC1PLgHbY": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Çöp poşetinden yılbaşı süsü nasıl yapılır?"
+ },
+ "1Gxzk6JUj58": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Claude Code için hangi GitHub repoları gerekli?"
+ },
+ "171DesQsp-E": {
+  "Başlık kalıbı": "düz anlatım",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Bu spor ne kadar huzurlu?"
+ },
+ "1xybpy3xMyU": {
+  "Başlık kalıbı": "karşılaştırma",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [
+   "daire"
+  ],
+  "soru": "Doğru sıva nasıl yapılır?"
+ },
+ "1sTAz40qPiU": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Dudak kaldırma ameliyatı sonrası nasıldır?"
+ },
+ "2la_yq1B3kk": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [
+   "daire"
+  ],
+  "soru": "Çimento ile bahçe nasıl süslenir?"
+ },
+ "1mED4WPUawY": {
+  "Başlık kalıbı": "soru",
+  "Kapak teması": "çizim",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Kadınlar kafalarında neden gemiyle geziyordu?"
+ },
+ "3A0lD0Jxafw": {
+  "Başlık kalıbı": "haber",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "ok"
+  ],
+  "soru": "Claude Opus 5.6 ile yapay zekada ne değişti?"
+ },
+ "28dg0kbpGUk": {
+  "Başlık kalıbı": "hikâye",
+  "Kapak teması": "çizim",
+  "Kapak düzeni": "geniş sahne",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Kraldan neden yüz kırbaç istedi?"
+ },
+ "38f14vHSCFo": {
+  "Başlık kalıbı": "haber",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "bulanık arka plan"
+  ],
+  "soru": "Yapay zeka ile film nasıl yapılır?"
+ },
+ "5QMPgsV3c80": {
+  "Başlık kalıbı": "karşılaştırma",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Sporu sabah mı akşam mı yapmalısın?"
+ },
+ "2JUx3tCtSU8": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Kalça ağrısını evde nasıl geçirebilirsin?"
+ },
+ "9hRSvBFtDLw": {
+  "Başlık kalıbı": "hikâye",
+  "Kapak teması": "çizim",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sol",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "parlama"
+  ],
+  "soru": "Gizli çip operasyonu nasıl yürütüldü?"
+ },
+ "37PYd0gdPY4": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sol",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Gizlice ne düşünüyorlar?"
+ },
+ "4Hm0W9v3YGw": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "En iyi telefon hangisi?"
+ },
+ "4EiWwOPSBPQ": {
+  "Başlık kalıbı": "karşılaştırma",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "tüm kare",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Arabalar grup kursa ne yazardı?"
+ },
+ "4G4hD8wH464": {
+  "Başlık kalıbı": "karşılaştırma",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "tüm kare",
+  "Kapak yazısı": "yok",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Hangi yaratık daha korkunç?"
+ },
+ "793mZ_EnhbA": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "18 tonluk top çamurda nasıl taşındı?"
+ },
+ "Aa2uNJplRkM": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sol",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "ok"
+  ],
+  "soru": "Bebek neden ağlıyor?"
+ },
+ "BZrM1XKWZXw": {
+  "Başlık kalıbı": "hikâye",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Maymun leopar kancasını kurtarabilecek mi?"
+ },
+ "WKBtg01NxCM": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Kabızlığa hangi yoga hareketleri iyi gelir?"
+ },
+ "O7SeSYDyiO4": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Amazon KDP'de yapay zeka ile boyama kitabı nasıl satılır?"
+ },
+ "oE2AfvCU0Qg": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Milyonlar değerindeki bu hata neydi?"
+ },
+ "ZQWTNlWzhhM": {
+  "Başlık kalıbı": "düz anlatım",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Cahit ne deniyor?"
+ },
+ "TL1hIoGdmd4": {
+  "Başlık kalıbı": "soru",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [
+   "parlama"
+  ],
+  "soru": "Burcunun ilişkideki kırmızı bayrağı ne?"
+ },
+ "K1UvDEnbb8A": {
+  "Başlık kalıbı": "hikâye",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Bu yavru sincap nasıl kurtarıldı?"
+ },
+ "P0-fhuxoFtc": {
+  "Başlık kalıbı": "düz anlatım",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Bu zorlu hareketi kim yapabilir?"
+ },
+ "Cg5FTa01f94": {
+  "Başlık kalıbı": "soru",
+  "Kapak teması": "çizim",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "En güçlü Türk devleti hangisi?"
+ },
+ "zQuKyze0Fgg": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "tüm kare",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Hangi kulaklık markası daha iyi?"
+ },
+ "0Bvlh_FZv_Y": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Kaplan suda ne yapıyor?"
+ },
+ "ZW56nbkD86c": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [
+   "parlama"
+  ],
+  "soru": "Evliliğiniz ne zaman gerçekleşecek?"
+ },
+ "ZbYK0yp27V4": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "yok",
+  "Vurgu": [
+   "daire"
+  ],
+  "soru": "Bu balina neden kıyıya vurdu?"
+ },
+ "Zi_tExEPHtM": {
+  "Başlık kalıbı": "haber",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Timsah avını nasıl yakaladı?"
+ },
+ "mCHVKpdcRdM": {
+  "Başlık kalıbı": "düz anlatım",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Yeni monitörün özellikleri nelerdir?"
+ },
+ "MYS3UXog6rI": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Hangi kartı seçeceksin?"
+ },
+ "VPlwmmJM47Y": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "ChatGPT ile nasıl görsel yapılır?"
+ },
+ "UaziTTgCxaU": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Saç kesimi nasıl sonuçlandı?"
+ },
+ "KaYwOxp8Kk4": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "yok",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "parlama"
+  ],
+  "soru": "Yapay zeka gelecekte insanlığı kontrol mü edecek?"
+ },
+ "GW10h4PpbHI": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Eski kavanozlardan nasıl yılbaşı süsü yapılır?"
+ },
+ "03dYr7LTRp0": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "yok",
+  "Vurgu": [
+   "büyütme"
+  ],
+  "soru": "Dev köpekbalığından nasıl kurtulabilirsin?"
+ },
+ "6e7GBWEbLD0": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "geniş sahne",
+  "Ana öğenin yeri": "tüm kare",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Noel dansı koreografisini birlikte öğrenelim mi?"
+ },
+ "NXbd38M66xY": {
+  "Başlık kalıbı": "iddia",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "geniş sahne",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Recep İvedik'in gençliği nasıl geçmiştir?"
+ },
+ "wqRt90oQtOc": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Yapay zeka hayatımızı bu kadar kolaylaştırabilir mi?"
+ },
+ "v0BmBBTZOt8": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Kasım ayı burcunuzu nasıl etkileyecek?"
+ },
+ "rViJxsPAI1U": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sol",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Hasan Sabbah'ın kitabında ne yazıyordu?"
+ },
+ "hHbVBWoqUGM": {
+  "Başlık kalıbı": "hikâye",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "geniş sahne",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Himmler'in sonu nasıl geldi?"
+ },
+ "1o_zNKuF23I": {
+  "Başlık kalıbı": "uyarı",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Falınızdaki harf kime işaret ediyor?"
+ },
+ "1s-8mu6zUes": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sol",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Terazi burcunu 2027'de neler bekliyor?"
+ },
+ "2381ihPFPak": {
+  "Başlık kalıbı": "uyarı",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Bu hayvan tehlikeli mi?"
+ },
+ "1PPDY20ztRg": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [
+   "parlama"
+  ],
+  "soru": "Yeni bir başlangıç için hazır mısın?"
+ },
+ "59Ps0oPGY88": {
+  "Başlık kalıbı": "haber",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Hangi karakterle yarışa hazır mısın?"
+ },
+ "2KHcx31-zgw": {
+  "Başlık kalıbı": "soru",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Nvidia çipleri Çin'e ulaştı mı?"
+ },
+ "1hG5IaPKj00": {
+  "Başlık kalıbı": "iddia",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Köpekler deniz aslanlarına nasıl saldırdı?"
+ },
+ "79DWYjHaxIY": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "tüm kare",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Hangi bilgisayar portu ne işe yarar?"
+ },
+ "5lvZA2QmbDc": {
+  "Başlık kalıbı": "hikâye",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Hurda motoru nasıl sıfırdan topladık?"
+ },
+ "1RfFC0-engE": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Yapay zeka Blender'ı nasıl kontrol eder?"
+ },
+ "19FbcfpWJhM": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Diyetle kaç kilo verildi?"
+ },
+ "25J6jVZBgq4": {
+  "Başlık kalıbı": "iddia",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "parlama"
+  ],
+  "soru": "Windows telefon bağlantısı daha mı iyi oldu?"
+ },
+ "1vtuYpRW2K8": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Bu hayvan dönüşümü gerçek mi?"
+ },
+ "2mo3fw9YYck": {
+  "Başlık kalıbı": "hikâye",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Saç kesiminden sonra ne oldu?"
+ },
+ "1mcB8e_cDiQ": {
+  "Başlık kalıbı": "düz anlatım",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Meczup şeyh kimdir?"
+ },
+ "3DTWlluo1oU": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "parlama"
+  ],
+  "soru": "Bu taktiği mutlaka uygulamalı mısın?"
+ },
+ "2HXKz-EvIaU": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Kanalizasyon mikroplu tüpe idrar mı dökülür?"
+ },
+ "3IF3H5dxU3U": {
+  "Başlık kalıbı": "karşılaştırma",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Yapay zeka toplantıları daha az acı verici hale getirebilir mi?"
+ },
+ "5To7Nl3ivb0": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "tüm kare",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "yok",
+  "Vurgu": [
+   "daire",
+   "ok",
+   "parlama"
+  ],
+  "soru": "İnce bilekleri kalınlaştırmak gerçekten işe yarıyor mu?"
+ },
+ "2T2l8bCdJ7s": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "7 çakranı nasıl dengeleyebilirsin?"
+ },
+ "9n8I3pvFmnI": {
+  "Başlık kalıbı": "haber",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "geniş sahne",
+  "Ana öğenin yeri": "sol",
+  "Kapak yazısı": "yok",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Varşova Ghetto'nun kralı ne zaman bedel ödedi?"
+ },
+ "407MAico6MY": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Beni kim düşüyor?"
+ },
+ "4NiSVdOotyo": {
+  "Başlık kalıbı": "karşılaştırma",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Hangi yapay zeka daha iyi?"
+ },
+ "4LkdNZOORhM": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "ok"
+  ],
+  "soru": "Yapay zeka film montajı nasıl yapılır?"
+ },
+ "4QoFGPhdvN4": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "tüm kare",
+  "Kapak yazısı": "yok",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Renkler ve araçlar nelerdir?"
+ },
+ "7AWQjLWBCoY": {
+  "Başlık kalıbı": "düz anlatım",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "sol",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "İslamiyet öncesi Türk tarihi dersi nerede?"
+ },
+ "Az7qyVJv0cA": {
+  "Başlık kalıbı": "hikâye",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Bebek köpekbalığı neden hasta oldu?"
+ },
+ "Ja2u3KlYNJg": {
+  "Başlık kalıbı": "düz anlatım",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "geniş sahne",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Bebek ve ördek nasıl eğleniyor?"
+ },
+ "A2bdd3WwDE8": {
+  "Başlık kalıbı": "nasıl yapılır",
+  "Kapak teması": "çizim",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "yok",
+  "Vurgu": [
+   "ok"
+  ],
+  "soru": "Omurga sağlığı nasıl düzeltilir?"
+ },
+ "ELsXhePjBxI": {
+  "Başlık kalıbı": "iddia",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Geliştiriciler aboneliklerini neden iptal ediyor?"
+ },
+ "mdATteBtU7Q": {
+  "Başlık kalıbı": "soru",
+  "Kapak teması": "çizim",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Bu yazıyı kim yazdı?"
+ },
+ "9TDH-cLAww0": {
+  "Başlık kalıbı": "hikâye",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "sol",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Çin'deki televizyon eğitimi nasıl?"
+ },
+ "3qo3_831YCg": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Oğlak burcunu kızdırmanın yolları neler?"
+ },
+ "HyXsw_tN718": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "1-3 kelime",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Köpek ne kadar hızlı koşuyor?"
+ },
+ "PKtUKASP-5I": {
+  "Başlık kalıbı": "iddia",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Spor yüzü gerçekten değiştirir mi?"
+ },
+ "fRm97CuFTR0": {
+  "Başlık kalıbı": "soru",
+  "Kapak teması": "yapay zekâ görseli",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Mehmetçik ismi nereden geliyor?"
+ },
+ "CFPYDmrS4f4": {
+  "Başlık kalıbı": "soru",
+  "Kapak teması": "karanlık",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [
+   "parlama"
+  ],
+  "soru": "CAD programı olmadan tasarım yapılır mı?"
+ },
+ "FRl6szKhp2I": {
+  "Başlık kalıbı": "düz anlatım",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "kolaj",
+  "Ana öğenin yeri": "sol",
+  "Kapak yazısı": "yok",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Traktör aksı nasıl tamir edilir?"
+ },
+ "-DuDepueEIo": {
+  "Başlık kalıbı": "uyarı",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [
+   "ok"
+  ],
+  "soru": "Dünyayı nasıl bir tehlike bekliyor?"
+ },
+ "lWRObVU7myo": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "canlı renkli",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Tavada pişen bu balık ne kadar lezzetli?"
+ },
+ "Yg_GI1fHIPU": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "sinematik",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Mürekkep balıkları nasıl çiftleşir?"
+ },
+ "P8emmKXKPiE": {
+  "Başlık kalıbı": "düz anlatım",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "yok",
+  "Yüz": "yok",
+  "Vurgu": [],
+  "soru": "Zor işler akıllı insanlar için mi?"
+ },
+ "gJ1awyzKaeU": {
+  "Başlık kalıbı": "merak boşluğu",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "sakin",
+  "Vurgu": [],
+  "soru": "Akrep burcunu 2027'de aşk hayatında neler bekliyor?"
+ },
+ "eK7KnuArETs": {
+  "Başlık kalıbı": "liste",
+  "Kapak teması": "sade",
+  "Kapak düzeni": "tek odak",
+  "Ana öğenin yeri": "orta",
+  "Kapak yazısı": "4+ kelime",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [],
+  "soru": "Fotoğrafları film karesine dönüştüren komutlar neler?"
+ },
+ "b-9FQyPSIuE": {
+  "Başlık kalıbı": "hikâye",
+  "Kapak teması": "gerçek fotoğraf",
+  "Kapak düzeni": "ikiye bölünmüş",
+  "Ana öğenin yeri": "sağ",
+  "Kapak yazısı": "yok",
+  "Yüz": "güçlü ifade",
+  "Vurgu": [
+   "ok"
+  ],
+  "soru": "Örümcek Adam hapishaneden nasıl kaçtı?"
  }
 }
